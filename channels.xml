@@ -62,12 +62,10 @@
   <channel site="content.astro.com.my" site_id="198" lang="en" xmltv_id="HGTVAsia.us@SD">HGTV HD</channel>
   <channel site="content.astro.com.my" site_id="287" lang="en" xmltv_id="DW.de@English">DW English</channel>
   <channel site="content.astro.com.my" site_id="295" lang="en" xmltv_id="CNA.sg@SD">CNA HD</channel>
-  <channel site="content.astro.com.my" site_id="338" lang="en" xmltv_id="TLCSoutheastAsia.sg@SD">TLC HD</channel>
   <channel site="content.astro.com.my" site_id="369" lang="en" xmltv_id="CrimePlusInvestigationAsia.sg@SD">Crime &amp; Investigation HD</channel>
   <channel site="content.astro.com.my" site_id="370" lang="en" xmltv_id="NickelodeonAsia.sg@SD">Nickelodeon HD</channel>
   <channel site="content.astro.com.my" site_id="371" lang="en" xmltv_id="CartoonNetworkAsia.sg@SD">Cartoon Network HD</channel>
   <channel site="content.astro.com.my" site_id="385" lang="en" xmltv_id="CCTV4Asia.cn@SD">CCTV4 HD</channel>
-  <channel site="content.astro.com.my" site_id="392" lang="en" xmltv_id="NickJrAsia.sg@SD">Nick Jr.</channel>
   <channel site="content.astro.com.my" site_id="423" lang="en" xmltv_id="CNBCAsia.sg@SD">CNBC Asia HD</channel>
   <channel site="content.astro.com.my" site_id="426" lang="en" xmltv_id="CGTN.cn@SD">CGTN HD</channel>
   <channel site="content.astro.com.my" site_id="428" lang="en" xmltv_id="NHKWorldPremium.jp@SD">NHK World Premium</channel>
@@ -812,6 +810,7 @@
   <channel site="tvguide.com" site_id="9200006977" lang="en" xmltv_id="StarzKidsFamily.us@East">STARZ Kids &amp; Family</channel>
   <channel site="tvguide.com" site_id="9200009245" lang="en" xmltv_id="DestinationAmerica.us@SD">Destination America</channel>
   <channel site="tvguide.com" site_id="9200009884" lang="en" xmltv_id="FoxSports2.us@HD">FOX Sports 2</channel>
+  <channel site="tvguide.com" site_id="9200011769" lang="en" xmltv_id="Reelz.us@SD">Reelz</channel>
   <channel site="tvguide.com" site_id="9200012085" lang="en" xmltv_id="CMT.us@East">CMT</channel>
   <channel site="tvguide.com" site_id="9200012343" lang="en" xmltv_id="E.us@East">E!</channel>
   <channel site="tvguide.com" site_id="9200014754" lang="en" xmltv_id="MTV.us@East">MTV</channel>
@@ -858,6 +857,7 @@
   <channel site="tvpassport.com" site_id="laff--network-hd/20170" lang="en" xmltv_id="Laff.us@SD">Laff - Network HD</channel>
   <channel site="tvpassport.com" site_id="ontario-legislature/417" lang="en" xmltv_id="LegislativeAssemblyofOntario.ca@SD">Ontario Legislature</channel>
   <channel site="tvpassport.com" site_id="mtv-classic--east/2093" lang="en" xmltv_id="MTVClassic.us@East">MTV Classic - East</channel>
+  <channel site="tvpassport.com" site_id="mtv-live-hd/6081" lang="en" xmltv_id="MTVLive.us@SD">MTV Live HD</channel>
   <channel site="tvpassport.com" site_id="one-america-news-network/12614" lang="en" xmltv_id="OneAmericaNewsNetwork.us@SD">One America News Network</channel>
   <channel site="tvpassport.com" site_id="pbs-kids-247/31867" lang="en" xmltv_id="PBSKids.us@SD">PBS KIDS 24/7</channel>
   <channel site="tvpassport.com" site_id="positiv/4456" lang="en" xmltv_id="PositivTV.us@SD">PosiTiV</channel>
