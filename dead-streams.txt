@@ -1,5 +1,6 @@
 3 Stones TV | HTTP 404 | https://goliveafrica.media:9998/live/64d21e682fd26/index.m3u8
 ABC 22 Dayton OH (WKEF) | HTTP 404 | https://linear-690.frequency.stream/dist/stirr/690/hls/master/playlist.m3u8
+ACN TV | HTTP 404 | https://cdn.acnlive.net/LiveApp/streams/hold_the_line.m3u8
 AMC | HTTP 404 | http://41.205.93.154/AMC/index.m3u8
 Adinkra TV | HTTP 404 | https://59d39900ebfb8.streamlock.net/adinkratvny/adinkratvny/playlist.m3u8
 Afrique54 TV | HTTP 404 | https://video1.getstreamhosting.com:1936/8318/8318/playlist.m3u8
@@ -16,7 +17,6 @@ Burbank Channel | HTTP 404 | https://cdn3.wowza.com/5/djRwZmQvTEJidmZD/burbank/G
 CBBC HD | HTTP 404 | https://cdn.stmify.com/bbc/stream/CBBC/hevc_iptv_mse_v0.mpd
 CBS 22 South Bend IN (WSBT) | HTTP 404 | https://linear-693.frequency.stream/dist/stirr/693/hls/master/playlist.m3u8
 CBeebies HD | HTTP 404 | https://cdn.stmify.com/bbc/stream/CBEEBIES/hevc_iptv_mse_v0.mpd
-CGTN English | HTTP 404 | https://h5cul1yar48um3t.wcetv.com/hls/cgtn.m3u8
 CLTV 36 | HTTP 404 | https://live.cltv36.tv:5443/LiveApp/streams/cltvlive.m3u8
 CMTv Kenya | HTTP 404 | https://goliveafrica.media:9998/live/64ede813cfe1a/index.m3u8
 CP24 | HTTP 404 | https://tvsen6.aynaott.com/cp24/index.m3u8
@@ -73,6 +73,7 @@ Lindell TV | HTTP 404 | https://rumble.com/live-hls/6v67mu/playlist.m3u8
 Little Guyana TV | HTTP 404 | https://video1.getstreamhosting.com:1936/8122/8122/playlist.m3u8
 Littleton 8 TV (Littleton CO) | HTTP 404 | https://ch8.littletongov.org/live-2/live/live.m3u8
 Living Faith TV | HTTP 404 | https://cdn-unified-hls.streamspot.com/ingest1/0b5c0f18e9/playlist.m3u8?origin=1
+Lolwe TV | HTTP 404 | https://goliveafrica.media:9998/live/62580e144eb43/index.m3u8
 Lotus TV | HTTP 404 | https://play-sh.quklive.com/live/1780907795235397.m3u8
 Lucas & Friends | HTTP 404 | https://app.viloud.tv/hls/channel/01e3b17a3605b7c0389411ae3d5dfd6e.m3u8
 MOF TV | HTTP 404 | https://goliveafrica.media:9998/live/6425a6efa15c8/index.m3u8
@@ -120,6 +121,7 @@ Sky Sport Select | HTTP 404 | http://37.49.224.5/stream/53/index.m3u8
 Sky Sports F1 | HTTP 404 | https://cdn.stmify.com/out/v1/SKY_SPORTS_F1/index.m3u8
 Sky Sports NFL | HTTP 404 | https://cdn.stmify.com/out/v1/SKY_SPORTS_ACTION/index.m3u8
 Sky Sports News | HTTP 404 | https://cdn.stmify.com/out/v1/SKY_SPORTS_PREMIER_LEAGUE/index.m3u8
+Sony Sports Ten 2 | HTTP 404 | http://103.16.24.4:8083/6.m3u8
 Stockton GovTV (Stockton CA) | HTTP 404 | https://cdn3.wowza.com/5/dk84U1p2UUdoMGxT/stockton/G0044_008/playlist.m3u8
 Summer of Movies | HTTP 404 | https://jmp2.uk/plu-6654adb1f99922000854388c.m3u8
 TBN | HTTP 404 | https://livecdn.use1-0004.jwplive.com/live/sites/Yal8cmyO/media/fCGf6ROk/live.isml/.m3u8
@@ -128,6 +130,7 @@ TNT Sports 1 | HTTP 404 | http://37.49.224.5/stream/1/index.m3u8
 TNT Sports 2 | HTTP 404 | http://37.49.224.5/stream/2/index.m3u8
 TNT Sports 3 | HTTP 404 | http://37.49.224.5/stream/3/index.m3u8
 TNT Sports 4 | HTTP 404 | http://37.49.224.5/stream/4/index.m3u8
+TSTV | HTTP 404 | https://reflector.watchtstv.com/hls/livestream.m3u8
 TV Panou | HTTP 404 | http://tvpanoucom.srfms.com:1935/tvpanoucom/livestream/playlist.m3u8
 TV-WEST | HTTP 404 | https://tv-west.lg.mncdn.com/tv_west/tv_west.stream/playlist.m3u8
 TV3 | HTTP 404 | https://customer-ezarl905qqr949qs.cloudflarestream.com/856e914abd09e036ce9ce4fa649278b2/manifest/video.m3u8
