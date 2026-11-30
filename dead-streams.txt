@@ -1,6 +1,5 @@
 3 Stones TV | HTTP 404 | https://goliveafrica.media:9998/live/64d21e682fd26/index.m3u8
 ABC 22 Dayton OH (WKEF) | HTTP 404 | https://linear-690.frequency.stream/dist/stirr/690/hls/master/playlist.m3u8
-ACN TV | HTTP 404 | https://cdn.acnlive.net/LiveApp/streams/hold_the_line.m3u8
 AMC | HTTP 404 | http://41.205.93.154/AMC/index.m3u8
 Adinkra TV | HTTP 404 | https://59d39900ebfb8.streamlock.net/adinkratvny/adinkratvny/playlist.m3u8
 Afrique54 TV | HTTP 404 | https://video1.getstreamhosting.com:1936/8318/8318/playlist.m3u8
@@ -19,7 +18,6 @@ CBS 22 South Bend IN (WSBT) | HTTP 404 | https://linear-693.frequency.stream/dis
 CBeebies HD | HTTP 404 | https://cdn.stmify.com/bbc/stream/CBEEBIES/hevc_iptv_mse_v0.mpd
 CLTV 36 | HTTP 404 | https://live.cltv36.tv:5443/LiveApp/streams/cltvlive.m3u8
 CMTv Kenya | HTTP 404 | https://goliveafrica.media:9998/live/64ede813cfe1a/index.m3u8
-CP24 | HTTP 404 | https://tvsen6.aynaott.com/cp24/index.m3u8
 Cartoon Classics | HTTP 404 | https://daiconnect.com/live/hls/tvup/rk-cartoonclassics/578f4b7eb725168349ec0af81b21d388/index.m3u8
 Cartoon Network Asia Thailand | HTTP 404 | http://103.148.210.190:8000/play/a14r
 Clergy TV | HTTP 404 | https://goliveafrica.media:9998/live/650452cf2ddb2/index.m3u8
@@ -37,21 +35,16 @@ Discovery Channel | HTTP 404 | http://37.49.224.5/stream/11/index.m3u8
 Discovery History | HTTP 404 | http://37.49.224.5/stream/12/index.m3u8
 Discovery Science Europe UK | HTTP 404 | http://37.49.224.5/stream/9/index.m3u8
 Discovery Turbo | HTTP 404 | http://37.49.224.5/stream/13/index.m3u8
-Distrito Comedia | HTTP 404 | http://45.5.57.58:8000/play/a07n/index.m3u8
 Documentary+ International | HTTP 404 | https://1d153317c8db4250b3789601274e2402.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-887-DOCUMENTARYINTERNATIONAL-DOCUMENTARYPLUS/mt/documentaryplus/887/hls/master/playlist.m3u8
 EBN TV | HTTP 404 | https://goliveafrica.media:9998/live/65d8475d1e6cb/index.m3u8
 Elevate TV | HTTP 404 | https://goliveafrica.media:9998/live/64a98a7eac12a/index.m3u8
 Escambia County TV ECTV (Escambia County FL) | HTTP 404 | https://cpcdn.azureedge.net/ESCAMBIACOFLLIVE1/ESCAMBIACOFLLIVE1/playlist.m3u8
-Fox Business Network | HTTP 404 | https://tvsen6.aynaott.com/foxbusiness/index.m3u8
-Fox News Channel | HTTP 404 | https://tvsen6.aynaott.com/foxnews/index.m3u8
 GBS TV | HTTP 404 | https://goliveafrica.media:9998/live/647460ac1ddd6/index.m3u8
 GMTV | HTTP 404 | https://livechannel.mdc.akamaized.net/stitch/livechannel/1341/master1400000.m3u8;session=live_stream_1341
 GTN TV | HTTP 404 | https://goliveafrica.media:9998/live/644e07abdc1d3/index.m3u8
 GZT | HTTP 404 | https://gzttv-live.lg.mncdn.com/gzttv/gzttv/playlist.m3u8
 Gainesville Community 12TV (Gainesville FL) | HTTP 404 | https://lin10.isilive.ca/live/gainesville/live/index.m3u8
 Galaxy TV | HTTP 404 | https://stream.castr.com/6463248048d6cd3e143655b2/live_43351ad0f3b411ed81c78fcc31887c54/index.fmp4.m3u8
-Giggle Mug | HTTP 404 | https://tvsen6.aynaott.com/ytv/index.m3u8
-Golf Channel | HTTP 404 | https://tvsen6.aynaott.com/golfchannel/index.m3u8
 HLC TV | HTTP 404 | https://goliveafrica.media:9998/live/627d06e001aaf/index.m3u8
 Heaven Bound TV | HTTP 404 | https://goliveafrica.media:9998/live/62580b337c021/index.m3u8
 His Grace TV | HTTP 404 | https://goliveafrica.media:9998/live/6593c35f9c090/index.m3u8
@@ -68,24 +61,19 @@ KSTV Uganda | HTTP 404 | https://live.esteem.africa/kstv/hls/0/stream.m3u8
 Kartoon Channel! | HTTP 404 | https://rarelivetv8080.neocities.org/USA_KARTOON_CHANNEL/index.m3u8
 Kass TV | HTTP 404 | https://goliveafrica.media:9998/live/62f643cdca8cf/index.m3u8
 Lakewood Channel 8 (Lakewood CO) | HTTP 404 | https://live8fd.lakewood.org/live-2/live/live.m3u8
-Le Monde en 24h | HTTP 404 | https://stream.berosat.live/hls/monde24h-tv-index/monde24h-tv-index.m3u8
 Lindell TV | HTTP 404 | https://rumble.com/live-hls/6v67mu/playlist.m3u8
 Little Guyana TV | HTTP 404 | https://video1.getstreamhosting.com:1936/8122/8122/playlist.m3u8
 Littleton 8 TV (Littleton CO) | HTTP 404 | https://ch8.littletongov.org/live-2/live/live.m3u8
 Living Faith TV | HTTP 404 | https://cdn-unified-hls.streamspot.com/ingest1/0b5c0f18e9/playlist.m3u8?origin=1
-Lolwe TV | HTTP 404 | https://goliveafrica.media:9998/live/62580e144eb43/index.m3u8
 Lotus TV | HTTP 404 | https://play-sh.quklive.com/live/1780907795235397.m3u8
 Lucas & Friends | HTTP 404 | https://app.viloud.tv/hls/channel/01e3b17a3605b7c0389411ae3d5dfd6e.m3u8
 MOF TV | HTTP 404 | https://goliveafrica.media:9998/live/6425a6efa15c8/index.m3u8
-MS NOW | HTTP 404 | https://tvsen6.aynaott.com/msnbc/index.m3u8
 Mashariki TV | HTTP 404 | https://goliveafrica.media:9998/live/634adc0806f2b/index.m3u8
 Mission TV | HTTP 404 | http://stream.missiontv.com:1935/live/missiontv_720p/playlist.m3u8
 Mission TV | HTTP 404 | https://6096a9cf11ae5.streamlock.net:1943/live/missiontv/playlist.m3u8
-Monte Carlo Digital Television | HTTP 404 | https://fl718492-exthls-p1.flovp.com/fl718492/live/live.m3u8
 More TV Sci-fi | HTTP 404 | https://jmp2.uk/plu-645e00d5d3fdde000829463a.m3u8
 Mwangaza TV | HTTP 404 | https://goliveafrica.media:9998/live/6516be24a6bac/index.m3u8
 NBC 1 | HTTP 404 | https://hls2.nbcplus.na/hls/high_nbc1.m3u8
-NFL Network | HTTP 404 | https://tvsen6.aynaott.com/nfl/index.m3u8
 New Vision TV | HTTP 404 | https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_027/Stream/playlist.m3u8
 Nice TV Kenya | HTTP 404 | https://goliveafrica.media:9998/live/64ada04aa7678/index.m3u8
 Njata TV | HTTP 404 | https://goliveafrica.media:9998/live/625816e585a2b/index.m3u8
@@ -138,7 +126,6 @@ TVCARiB | HTTP 404 | https://cdn.mycloudstream.io/hls/live/broadcast/s6nitpvn/in
 Talkin Live Classics TV | HTTP 404 | https://2-fss-1.streamhoster.com/pl_122/206338-3120682-1/playlist.m3u8
 Tanzania Safari Channel | HTTP 404 | https://stream-134630.castr.net/5fe35eae8c53540cab83659a/live_12bb7dc0590211f1951119e8afeb4224/index.m3u8
 Tanzania Safari Channel | HTTP 404 | https://stream-134630.castr.net/5fe35eae8c53540cab83659a/live_31dabe40323511f08b8efff0016f3b67/index.m3u8
-TeenNick | HTTP 404 | http://92.114.85.87:8010/play/a009/index.m3u8
 Teletubbies | HTTP 404 | https://jmp2.uk/plu-64e50055286f6b000838c067.m3u8
 That's 70s | HTTP 404 | http://92.114.85.72:8000/play/a0lc
 That's TV | HTTP 404 | http://92.114.85.72:8000/play/a0lb
@@ -150,6 +137,4 @@ True Crime Now | HTTP 404 | https://jmp2.uk/plu-65a7b04e7bdc8d0008488307.m3u8
 UTV | HTTP 404 | https://goliveafrica.media:9998/live/62580d78ac508/index.m3u8
 Urejesho TV Africa | HTTP 404 | https://goliveafrica.media:9998/live/64a26e4dd21a3/index.m3u8
 WITN 22 (Wilmington DE) | HTTP 404 | https://witn.cablecast.tv/live-4/live/live.m3u8
-Willow | HTTP 404 | https://tvsen5.aynaott.com/willowhd/index.m3u8
 X 102.7 FM | HTTP 404 | https://stream.castr.com/65dee3aad6beacddbd6cd1af/live_21e811c0d60d11eeaa1a471c2c967e4a/index.m3u8
-beIN Sports USA | HTTP 404 | https://tvsen6.aynaott.com/beinsports/index.m3u8
