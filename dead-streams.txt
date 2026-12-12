@@ -92,7 +92,6 @@ Nice TV Kenya | HTTP 404 | https://goliveafrica.media:9998/live/64ada04aa7678/in
 Nick Jr Club | HTTP 404 | https://i.mjh.nz/.r/10-nick-jr.m3u8
 NickToons | HTTP 404 | https://i.mjh.nz/.r/10-nicktoons.m3u8
 NickToons 90s | HTTP 404 | https://i.mjh.nz/.r/10-nicktoons-90s.m3u8
-Nickelodeon Asia HD | HTTP 404 | http://217.131.2.164:9999/stream/test/nickth/master.m3u8
 Njata TV | HTTP 404 | https://goliveafrica.media:9998/live/625816e585a2b/index.m3u8
 OAN Plus KPVM-LD | HTTP 404 | https://2-fss-2.streamhoster.com/pl_118/206858-4404458-1/playlist.m3u8
 Ogun State TV | HTTP 410 | https://hls-live-media-gc.cdn01.net/mpegts/232076_1278310/gNLf8P8wQsQG5Xo6J_cBuA/1796195571/media_mpegts_0.m3u8
@@ -119,6 +118,7 @@ TCT | HTTP 404 | https://cdn.jwplayer.com/live/broadcast/frRD2nUK.m3u8
 TSTV | HTTP 404 | https://reflector.watchtstv.com/hls/livestream.m3u8
 TV3 | HTTP 404 | https://customer-ezarl905qqr949qs.cloudflarestream.com/856e914abd09e036ce9ce4fa649278b2/manifest/video.m3u8
 TVCARiB | HTTP 404 | https://cdn.mycloudstream.io/hls/live/broadcast/s6nitpvn/index.m3u8
+TVSA Public Channel | HTTP 404 | https://edge-f.swagit.com/live/sanantoniotx/live-2-a/playlist.m3u8
 Talkin Live Classics TV | HTTP 404 | https://2-fss-1.streamhoster.com/pl_122/206338-3120682-1/playlist.m3u8
 Tanzania Safari Channel | HTTP 404 | https://stream-134630.castr.net/5fe35eae8c53540cab83659a/live_12bb7dc0590211f1951119e8afeb4224/index.m3u8
 Tanzania Safari Channel | HTTP 404 | https://stream-134630.castr.net/5fe35eae8c53540cab83659a/live_31dabe40323511f08b8efff0016f3b67/index.m3u8
