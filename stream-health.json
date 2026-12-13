@@ -285,7 +285,7 @@
     "status": "working"
   },
   "http://141.94.193.53/axn_black/index.m3u8": {
-    "consecutive_dead": 7,
+    "consecutive_dead": 8,
     "http_code": 404,
     "status": "dead"
   },
@@ -386,13 +386,13 @@
   },
   "http://181.224.255.210:8001/play/a0ou/index.m3u8?hls": {
     "consecutive_dead": 0,
-    "http_code": null,
-    "status": "uncertain"
+    "http_code": 200,
+    "status": "working"
   },
   "http://181.224.255.210:8001/play/a0rq/index.m3u8": {
-    "consecutive_dead": 0,
-    "http_code": null,
-    "status": "uncertain"
+    "consecutive_dead": 1,
+    "http_code": 404,
+    "status": "dead"
   },
   "http://181.78.106.127:5000/play/ca042/index.m3u8": {
     "consecutive_dead": 0,
@@ -503,11 +503,6 @@
     "consecutive_dead": 0,
     "http_code": 403,
     "status": "restricted"
-  },
-  "http://193.33.39.108:9019/play/a00t": {
-    "consecutive_dead": 0,
-    "http_code": null,
-    "status": "uncertain"
   },
   "http://193.46.58.239:8080/CbeebiesHD/index.m3u8": {
     "consecutive_dead": 0,
@@ -1010,9 +1005,9 @@
     "status": "working"
   },
   "http://45.171.64.30:6060/play/a032/index.m3u8": {
-    "consecutive_dead": 1,
-    "http_code": 404,
-    "status": "dead"
+    "consecutive_dead": 0,
+    "http_code": 200,
+    "status": "working"
   },
   "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/69.m3u8": {
     "consecutive_dead": 0,
@@ -1040,7 +1035,7 @@
     "status": "working"
   },
   "http://45.5.57.58:8000/play/a07n/index.m3u8": {
-    "consecutive_dead": 11,
+    "consecutive_dead": 12,
     "http_code": 404,
     "status": "dead"
   },
@@ -1486,8 +1481,8 @@
   },
   "http://antm.dynu.net:14285/rtp/232.84.1.16:8070": {
     "consecutive_dead": 0,
-    "http_code": 401,
-    "status": "restricted"
+    "http_code": 200,
+    "status": "working"
   },
   "http://antm.dynu.net:14285/rtp/232.84.1.19:8088": {
     "consecutive_dead": 0,
@@ -1496,13 +1491,13 @@
   },
   "http://antm.dynu.net:14285/rtp/232.84.1.20:8094": {
     "consecutive_dead": 0,
-    "http_code": 200,
-    "status": "working"
+    "http_code": 401,
+    "status": "restricted"
   },
   "http://antm.dynu.net:14285/rtp/232.84.1.44:8244": {
     "consecutive_dead": 0,
-    "http_code": 200,
-    "status": "working"
+    "http_code": 401,
+    "status": "restricted"
   },
   "http://antm.dynu.net:14285/rtp/232.84.1.47:8262": {
     "consecutive_dead": 0,
@@ -1573,6 +1568,16 @@
     "consecutive_dead": 0,
     "http_code": null,
     "status": "uncertain"
+  },
+  "http://edge01.cdn.omxx.net/live/ar/dz/xx/algerian_4kids/index.m3u8": {
+    "consecutive_dead": 0,
+    "http_code": 200,
+    "status": "working"
+  },
+  "http://edge01.cdn.omxx.net/live/ar/sa/mbc/mbc_max/index.m3u8": {
+    "consecutive_dead": 0,
+    "http_code": 200,
+    "status": "working"
   },
   "http://en.imamhossaintv.com/live/ih3.m3u8": {
     "consecutive_dead": 0,
@@ -1730,7 +1735,7 @@
     "status": "uncertain"
   },
   "http://svln.li/anewz.m3u8": {
-    "consecutive_dead": 17,
+    "consecutive_dead": 18,
     "http_code": 404,
     "status": "dead"
   },
@@ -1750,7 +1755,7 @@
     "status": "working"
   },
   "http://tv.sheffieldlive.org/hls/main.m3u8": {
-    "consecutive_dead": 39,
+    "consecutive_dead": 40,
     "http_code": 404,
     "status": "dead"
   },
@@ -1910,9 +1915,9 @@
     "status": "working"
   },
   "https://164475.gvideo.io/mpegts/164475_650646/master_mpegts.m3u8": {
-    "consecutive_dead": 0,
-    "http_code": 200,
-    "status": "working"
+    "consecutive_dead": 1,
+    "http_code": 404,
+    "status": "dead"
   },
   "https://1657061170.rsc.cdn77.org/HLS/FTF-LINEAR.m3u8": {
     "consecutive_dead": 0,
@@ -1980,7 +1985,7 @@
     "status": "working"
   },
   "https://2-fss-1.streamhoster.com/pl_122/206338-3120682-1/playlist.m3u8": {
-    "consecutive_dead": 19,
+    "consecutive_dead": 20,
     "http_code": 404,
     "status": "dead"
   },
@@ -2060,7 +2065,7 @@
     "status": "working"
   },
   "https://2-fss-2.streamhoster.com/pl_118/206858-4404458-1/playlist.m3u8": {
-    "consecutive_dead": 5,
+    "consecutive_dead": 6,
     "http_code": 404,
     "status": "dead"
   },
@@ -2525,9 +2530,9 @@
     "status": "working"
   },
   "https://5caf24a595d94.streamlock.net:1937/pvyugfkzkc/pvyugfkzkc/playlist.m3u8": {
-    "consecutive_dead": 0,
-    "http_code": 200,
-    "status": "working"
+    "consecutive_dead": 1,
+    "http_code": 404,
+    "status": "dead"
   },
   "https://5d00db0e0fcd5.streamlock.net/7410/7410/playlist.m3u8": {
     "consecutive_dead": 0,
@@ -2675,7 +2680,7 @@
     "status": "working"
   },
   "https://7mbd4ogkr3gx-hls-live.wmncdn.net/harvestusa/d57ffba6564caea2fee3f4085f19a098.sdp/playlist.m3u8": {
-    "consecutive_dead": 7,
+    "consecutive_dead": 8,
     "http_code": 404,
     "status": "dead"
   },
@@ -2910,7 +2915,7 @@
     "status": "working"
   },
   "https://a-cdn.klowdtv.com/live2/pursuitup/playlist.m3u8": {
-    "consecutive_dead": 24,
+    "consecutive_dead": 25,
     "http_code": 404,
     "status": "dead"
   },
@@ -3295,142 +3300,142 @@
     "status": "working"
   },
   "https://aegis-cloudfront-1.tubi.video/0094c1fc-7c41-45d0-af7a-6bbb62d6cd6e/playlist.m3u8": {
-    "consecutive_dead": 11,
+    "consecutive_dead": 12,
     "http_code": 404,
     "status": "dead"
   },
   "https://aegis-cloudfront-1.tubi.video/1e764712-0649-4946-bd7e-f1bbba3be6fa/playlist.m3u8": {
-    "consecutive_dead": 9,
+    "consecutive_dead": 10,
     "http_code": 404,
     "status": "dead"
   },
   "https://aegis-cloudfront-1.tubi.video/1f4cbb33-cb23-40ab-b54b-2965cc551b32/playlist.m3u8": {
-    "consecutive_dead": 10,
+    "consecutive_dead": 11,
     "http_code": 404,
     "status": "dead"
   },
   "https://aegis-cloudfront-1.tubi.video/240e3917-5be6-4a26-a1a2-878c9d40b5cf/master.m3u8": {
-    "consecutive_dead": 11,
+    "consecutive_dead": 12,
     "http_code": 404,
     "status": "dead"
   },
   "https://aegis-cloudfront-1.tubi.video/27de4f2e-7f9c-418a-9b0d-e4b35b0843a0/playlist.m3u8": {
-    "consecutive_dead": 10,
+    "consecutive_dead": 11,
     "http_code": 404,
     "status": "dead"
   },
   "https://aegis-cloudfront-1.tubi.video/33ccaca5-a666-4b28-8578-55a9ab9f06d5/playlist.m3u8": {
-    "consecutive_dead": 9,
+    "consecutive_dead": 10,
     "http_code": 404,
     "status": "dead"
   },
   "https://aegis-cloudfront-1.tubi.video/34cd3ae2-bb20-4594-af20-01f241a525ba/playlist.m3u8": {
-    "consecutive_dead": 10,
+    "consecutive_dead": 11,
     "http_code": 404,
     "status": "dead"
   },
   "https://aegis-cloudfront-1.tubi.video/55607a73-d5bd-4a09-979e-5933354469ee/playlist.m3u8": {
-    "consecutive_dead": 11,
+    "consecutive_dead": 12,
     "http_code": 404,
     "status": "dead"
   },
   "https://aegis-cloudfront-1.tubi.video/5f3c2b46-3b02-48e8-8e7b-3ce1d89395ce/playlist.m3u8": {
-    "consecutive_dead": 10,
+    "consecutive_dead": 11,
     "http_code": 404,
     "status": "dead"
   },
   "https://aegis-cloudfront-1.tubi.video/69c4e4f9-84fa-43eb-b38e-6d1f9464ca73/playlist.m3u8": {
-    "consecutive_dead": 4,
+    "consecutive_dead": 5,
     "http_code": 404,
     "status": "dead"
   },
   "https://aegis-cloudfront-1.tubi.video/69da419c-6bb2-473f-98c3-246153fc909b/playlist.m3u8": {
-    "consecutive_dead": 11,
+    "consecutive_dead": 12,
     "http_code": 404,
     "status": "dead"
   },
   "https://aegis-cloudfront-1.tubi.video/6d6d0f24-8445-4b4c-bdf6-44f9e38beaa4/playlist.m3u8": {
-    "consecutive_dead": 11,
+    "consecutive_dead": 12,
     "http_code": 404,
     "status": "dead"
   },
   "https://aegis-cloudfront-1.tubi.video/9f31e187-3d43-4ed0-81ba-63bd3bc560aa/playlist.m3u8": {
-    "consecutive_dead": 11,
+    "consecutive_dead": 12,
     "http_code": 404,
     "status": "dead"
   },
   "https://aegis-cloudfront-1.tubi.video/a0ad4b53-ab3a-48dd-be12-bc7f533c372c/playlist.m3u8": {
-    "consecutive_dead": 10,
+    "consecutive_dead": 11,
     "http_code": 404,
     "status": "dead"
   },
   "https://aegis-cloudfront-1.tubi.video/a1e671ae-d1c2-4e39-99c7-889e83056fd2/playlist.m3u8": {
-    "consecutive_dead": 10,
+    "consecutive_dead": 11,
     "http_code": 404,
     "status": "dead"
   },
   "https://aegis-cloudfront-1.tubi.video/a53514a7-f2aa-4d34-802e-c2b5594fc0d7/playlist.m3u8": {
-    "consecutive_dead": 11,
+    "consecutive_dead": 12,
     "http_code": 404,
     "status": "dead"
   },
   "https://aegis-cloudfront-1.tubi.video/b062c287-a170-47df-99e4-f5dcd441ee59/playlist.m3u8": {
-    "consecutive_dead": 11,
+    "consecutive_dead": 12,
     "http_code": 404,
     "status": "dead"
   },
   "https://aegis-cloudfront-1.tubi.video/b42ac280-5300-4db0-8a63-2ec2e52c5b5c/playlist.m3u8": {
-    "consecutive_dead": 11,
+    "consecutive_dead": 12,
     "http_code": 404,
     "status": "dead"
   },
   "https://aegis-cloudfront-1.tubi.video/ba23a03c-22ff-4a48-ae7e-dd8bf4ee4e29/kc_co.m3u8": {
-    "consecutive_dead": 10,
+    "consecutive_dead": 11,
     "http_code": 404,
     "status": "dead"
   },
   "https://aegis-cloudfront-1.tubi.video/bb1fc6ad-9948-42ea-aaf3-20acfcdeecac/playlist.m3u8": {
-    "consecutive_dead": 9,
+    "consecutive_dead": 10,
     "http_code": 404,
     "status": "dead"
   },
   "https://aegis-cloudfront-1.tubi.video/c95700f8-e51c-4a36-ad46-56f70fc9f1d9/playlist.m3u8": {
-    "consecutive_dead": 9,
+    "consecutive_dead": 10,
     "http_code": 404,
     "status": "dead"
   },
   "https://aegis-cloudfront-1.tubi.video/d4d923f2-17de-4371-b86d-43490499bcdb/playlist.m3u8": {
-    "consecutive_dead": 12,
+    "consecutive_dead": 13,
     "http_code": 404,
     "status": "dead"
   },
   "https://aegis-cloudfront-1.tubi.video/d76934f9-bea8-4cc2-a812-c2e8a9c5d40a/playlist.m3u8": {
-    "consecutive_dead": 11,
-    "http_code": 404,
-    "status": "dead"
-  },
-  "https://aegis-cloudfront-1.tubi.video/d8fc1d6c-fd55-45c8-973b-b7327ee1a6e0/playlist.m3u8": {
-    "consecutive_dead": 11,
-    "http_code": 404,
-    "status": "dead"
-  },
-  "https://aegis-cloudfront-1.tubi.video/e08080ff-3d87-4d9e-a156-91554fd2e39b/playlist.m3u8": {
-    "consecutive_dead": 9,
-    "http_code": 404,
-    "status": "dead"
-  },
-  "https://aegis-cloudfront-1.tubi.video/e739361e-fa12-4cac-92f3-e0dbf332cd88/playlist.m3u8": {
     "consecutive_dead": 12,
     "http_code": 404,
     "status": "dead"
   },
+  "https://aegis-cloudfront-1.tubi.video/d8fc1d6c-fd55-45c8-973b-b7327ee1a6e0/playlist.m3u8": {
+    "consecutive_dead": 12,
+    "http_code": 404,
+    "status": "dead"
+  },
+  "https://aegis-cloudfront-1.tubi.video/e08080ff-3d87-4d9e-a156-91554fd2e39b/playlist.m3u8": {
+    "consecutive_dead": 10,
+    "http_code": 404,
+    "status": "dead"
+  },
+  "https://aegis-cloudfront-1.tubi.video/e739361e-fa12-4cac-92f3-e0dbf332cd88/playlist.m3u8": {
+    "consecutive_dead": 13,
+    "http_code": 404,
+    "status": "dead"
+  },
   "https://aegis-cloudfront-1.tubi.video/e974981b-bbcd-42a3-a6c1-6c25e14f10bd/playlist.m3u8": {
-    "consecutive_dead": 11,
+    "consecutive_dead": 12,
     "http_code": 404,
     "status": "dead"
   },
   "https://aegis-cloudfront-1.tubi.video/ff0ad399-75ed-42ba-8c60-75bb6cb8c929/playlist.m3u8": {
-    "consecutive_dead": 9,
+    "consecutive_dead": 10,
     "http_code": 404,
     "status": "dead"
   },
@@ -3584,21 +3589,6 @@
     "http_code": 200,
     "status": "working"
   },
-  "https://allinonereborn2.online/xc/index.php?id=260738": {
-    "consecutive_dead": 0,
-    "http_code": 200,
-    "status": "working"
-  },
-  "https://allinonereborn2.online/xc/index.php?id=689741": {
-    "consecutive_dead": 0,
-    "http_code": 200,
-    "status": "working"
-  },
-  "https://allinonereborn2.online/xc/index.php?id=812449": {
-    "consecutive_dead": 0,
-    "http_code": 200,
-    "status": "working"
-  },
   "https://alpha.tv.online.tm/hls/ch007.m3u8": {
     "consecutive_dead": 0,
     "http_code": 200,
@@ -3615,7 +3605,7 @@
     "status": "working"
   },
   "https://alwxnet-ott-proxy.cloud9streaming.com/alwxnet/live/playlist.m3u8": {
-    "consecutive_dead": 42,
+    "consecutive_dead": 43,
     "http_code": 404,
     "status": "dead"
   },
@@ -5735,7 +5725,7 @@
     "status": "working"
   },
   "https://app.viloud.tv/hls/channel/01e3b17a3605b7c0389411ae3d5dfd6e.m3u8": {
-    "consecutive_dead": 44,
+    "consecutive_dead": 45,
     "http_code": 404,
     "status": "dead"
   },
@@ -6045,7 +6035,7 @@
     "status": "restricted"
   },
   "https://brightstar-hislight-pull-secure.akamaized.net/brightstarhislight/stream.m3u8": {
-    "consecutive_dead": 5,
+    "consecutive_dead": 6,
     "http_code": 404,
     "status": "dead"
   },
@@ -6111,8 +6101,8 @@
   },
   "https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=330188485": {
     "consecutive_dead": 0,
-    "http_code": 503,
-    "status": "restricted"
+    "http_code": null,
+    "status": "uncertain"
   },
   "https://c.mjh.nz/abc-act.m3u8": {
     "consecutive_dead": 0,
@@ -6780,7 +6770,7 @@
     "status": "working"
   },
   "https://cdn-unified-hls.streamspot.com/ingest1/0b5c0f18e9/playlist.m3u8?origin=1": {
-    "consecutive_dead": 38,
+    "consecutive_dead": 39,
     "http_code": 404,
     "status": "dead"
   },
@@ -6790,9 +6780,9 @@
     "status": "working"
   },
   "https://cdn-us-east-prod-ingest-infra-dacast-com.akamaized.net/8424fb7f-99a9-87ae-3861-f0620849d11c/source/index.m3u8": {
-    "consecutive_dead": 0,
-    "http_code": 200,
-    "status": "working"
+    "consecutive_dead": 1,
+    "http_code": 404,
+    "status": "dead"
   },
   "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00111-hearstmediaprod-xploreintlnl-samsungnl/playlist.m3u8": {
     "consecutive_dead": 0,
@@ -6895,9 +6885,9 @@
     "status": "working"
   },
   "https://cdn.adesaplus.com/TV3/index.m3u8": {
-    "consecutive_dead": 0,
-    "http_code": 200,
-    "status": "working"
+    "consecutive_dead": 1,
+    "http_code": 404,
+    "status": "dead"
   },
   "https://cdn.bestream.io:19360/elfaro1/elfaro1.m3u8": {
     "consecutive_dead": 0,
@@ -6945,7 +6935,7 @@
     "status": "working"
   },
   "https://cdn.jwplayer.com/live/broadcast/frRD2nUK.m3u8": {
-    "consecutive_dead": 11,
+    "consecutive_dead": 12,
     "http_code": 404,
     "status": "dead"
   },
@@ -6985,7 +6975,7 @@
     "status": "working"
   },
   "https://cdn.mycloudstream.io/hls/live/broadcast/s6nitpvn/index.m3u8": {
-    "consecutive_dead": 93,
+    "consecutive_dead": 94,
     "http_code": 404,
     "status": "dead"
   },
@@ -7110,32 +7100,32 @@
     "status": "working"
   },
   "https://cdn.stmify.com/bbc/stream/BBC_FOUR/hevc_iptv_mse_v0.mpd": {
-    "consecutive_dead": 36,
+    "consecutive_dead": 37,
     "http_code": 404,
     "status": "dead"
   },
   "https://cdn.stmify.com/bbc/stream/CBBC/hevc_iptv_mse_v0.mpd": {
-    "consecutive_dead": 36,
+    "consecutive_dead": 37,
     "http_code": 404,
     "status": "dead"
   },
   "https://cdn.stmify.com/bbc/stream/CBEEBIES/hevc_iptv_mse_v0.mpd": {
-    "consecutive_dead": 36,
+    "consecutive_dead": 37,
     "http_code": 404,
     "status": "dead"
   },
   "https://cdn.stmify.com/out/v1/SKY_SPORTS_ACTION/index.m3u8": {
-    "consecutive_dead": 25,
+    "consecutive_dead": 26,
     "http_code": 404,
     "status": "dead"
   },
   "https://cdn.stmify.com/out/v1/SKY_SPORTS_F1/index.m3u8": {
-    "consecutive_dead": 18,
+    "consecutive_dead": 19,
     "http_code": 404,
     "status": "dead"
   },
   "https://cdn.stmify.com/out/v1/SKY_SPORTS_PREMIER_LEAGUE/index.m3u8": {
-    "consecutive_dead": 25,
+    "consecutive_dead": 26,
     "http_code": 404,
     "status": "dead"
   },
@@ -7171,8 +7161,8 @@
   },
   "https://cdn.vegasplus.us/vegas/mpin/playlist.m3u8": {
     "consecutive_dead": 0,
-    "http_code": null,
-    "status": "uncertain"
+    "http_code": 200,
+    "status": "working"
   },
   "https://cdn.vegasplus.us/vegas/vltv/playlist.m3u8": {
     "consecutive_dead": 0,
@@ -7330,14 +7320,14 @@
     "status": "working"
   },
   "https://cdn3.wowza.com/5/UWpORHhLSEs5SkJs/martin/G0074_002/playlist.m3u8": {
-    "consecutive_dead": 1,
+    "consecutive_dead": 2,
     "http_code": 404,
     "status": "dead"
   },
   "https://cdn3.wowza.com/5/UWpORHhLSEs5SkJs/psl/G0262_003/playlist.m3u8": {
-    "consecutive_dead": 1,
-    "http_code": 404,
-    "status": "dead"
+    "consecutive_dead": 0,
+    "http_code": 200,
+    "status": "working"
   },
   "https://cdn3.wowza.com/5/V2Y2VmhqMEFDTUkx/beverlyhills/G0072_006/playlist.m3u8": {
     "consecutive_dead": 0,
@@ -7425,9 +7415,9 @@
     "status": "working"
   },
   "https://cdn3.wowza.com/5/cHYzekYzM2kvTVFH/charlotte/G0055_009/playlist.m3u8": {
-    "consecutive_dead": 1,
-    "http_code": 404,
-    "status": "dead"
+    "consecutive_dead": 0,
+    "http_code": 200,
+    "status": "working"
   },
   "https://cdn3.wowza.com/5/cHYzekYzM2kvTVFH/lakehavasucity/G0643_003/playlist.m3u8": {
     "consecutive_dead": 0,
@@ -7435,14 +7425,14 @@
     "status": "working"
   },
   "https://cdn3.wowza.com/5/cXdyRHF0Z3kxN0k2/brevardfl/G2111_002/playlist.m3u8": {
-    "consecutive_dead": 1,
-    "http_code": 404,
-    "status": "dead"
+    "consecutive_dead": 0,
+    "http_code": 200,
+    "status": "working"
   },
   "https://cdn3.wowza.com/5/cXdyRHF0Z3kxN0k2/citynmb/G2044_002/playlist.m3u8": {
-    "consecutive_dead": 1,
-    "http_code": 404,
-    "status": "dead"
+    "consecutive_dead": 0,
+    "http_code": 200,
+    "status": "working"
   },
   "https://cdn3.wowza.com/5/cXdyRHF0Z3kxN0k2/pinole/G0032_002/playlist.m3u8": {
     "consecutive_dead": 0,
@@ -7460,7 +7450,7 @@
     "status": "working"
   },
   "https://cdn3.wowza.com/5/djRwZmQvTEJidmZD/burbank/G0240_009/playlist.m3u8": {
-    "consecutive_dead": 93,
+    "consecutive_dead": 94,
     "http_code": 404,
     "status": "dead"
   },
@@ -7485,7 +7475,7 @@
     "status": "working"
   },
   "https://cdn3.wowza.com/5/dk84U1p2UUdoMGxT/stockton/G0044_008/playlist.m3u8": {
-    "consecutive_dead": 93,
+    "consecutive_dead": 94,
     "http_code": 404,
     "status": "dead"
   },
@@ -7615,7 +7605,7 @@
     "status": "working"
   },
   "https://ch8.littletongov.org/live-2/live/live.m3u8": {
-    "consecutive_dead": 93,
+    "consecutive_dead": 94,
     "http_code": 404,
     "status": "dead"
   },
@@ -7625,9 +7615,9 @@
     "status": "restricted"
   },
   "https://channels.ad-ug.com/live/ch03/index.m3u8": {
-    "consecutive_dead": 0,
-    "http_code": 200,
-    "status": "working"
+    "consecutive_dead": 1,
+    "http_code": 404,
+    "status": "dead"
   },
   "https://channels.trace.plus/Traceprod/AFRICA_EN_hd/index.m3u8": {
     "consecutive_dead": 0,
@@ -7726,8 +7716,8 @@
   },
   "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIzMDEiLCJjaGFpbiI6InIyIiwidHMiOjE3OTUzODk4NjYzODB9": {
     "consecutive_dead": 0,
-    "http_code": 503,
-    "status": "restricted"
+    "http_code": 200,
+    "status": "working"
   },
   "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIzMTQiLCJjaGFpbiI6ImNhc3QiLCJlZ3Jlc3NJZCI6ImIybWlycm9yIiwidHMiOjE3OTY5MjgzNDQ3OTB9": {
     "consecutive_dead": 0,
@@ -7960,12 +7950,12 @@
     "status": "working"
   },
   "https://cpcdn.azureedge.net/ESCAMBIACOFLLIVE1/ESCAMBIACOFLLIVE1/playlist.m3u8": {
-    "consecutive_dead": 57,
+    "consecutive_dead": 58,
     "http_code": 404,
     "status": "dead"
   },
   "https://cpcdn.azureedge.net/PASCOCOFLLIVE1/PASCOCOFLLIVE1/playlist.m3u8": {
-    "consecutive_dead": 1,
+    "consecutive_dead": 2,
     "http_code": 404,
     "status": "dead"
   },
@@ -8005,7 +7995,7 @@
     "status": "working"
   },
   "https://customer-ezarl905qqr949qs.cloudflarestream.com/856e914abd09e036ce9ce4fa649278b2/manifest/video.m3u8": {
-    "consecutive_dead": 93,
+    "consecutive_dead": 94,
     "http_code": 404,
     "status": "dead"
   },
@@ -8260,9 +8250,9 @@
     "status": "working"
   },
   "https://d1msejlow1t3l4.cloudfront.net/fta/hornbilltv/playlist.m3u8": {
-    "consecutive_dead": 1,
-    "http_code": 404,
-    "status": "dead"
+    "consecutive_dead": 0,
+    "http_code": 200,
+    "status": "working"
   },
   "https://d1nhni5l2n8hjt.cloudfront.net/gf.m3u8": {
     "consecutive_dead": 0,
@@ -9050,27 +9040,27 @@
     "status": "working"
   },
   "https://dai.google.com/linear/hls/pa/event/_xQBtL7ZSEClkNebaXzn8w/stream/355dbf8d-f7c8-48c1-bbdd-ef31a9556b27:DLS/variant/89482eec38cbebea5d44d9d4d9caa0eb/bandwidth/2121266.m3u8": {
-    "consecutive_dead": 8,
+    "consecutive_dead": 9,
     "http_code": 410,
     "status": "dead"
   },
   "https://dai.google.com/linear/hls/pa/event/dHA193vxQ_WqZNVoC-W5MA/stream/a5c859d1-7a36-4b61-95cc-11483d47c553:DLS/variant/690e51db471925c66012ed30bccdf901/bandwidth/416086.m3u8": {
-    "consecutive_dead": 8,
+    "consecutive_dead": 9,
     "http_code": 410,
     "status": "dead"
   },
   "https://dai.google.com/linear/hls/pa/event/jeTDC610T-OSPdiWhcl0Pg/stream/67b84198-17c3-4469-9294-92447e1ef8bf:CHS/variant/8abba06fc58700dc51d38101ab44d8fd/bandwidth/2121077.m3u8": {
-    "consecutive_dead": 8,
+    "consecutive_dead": 9,
     "http_code": 410,
     "status": "dead"
   },
   "https://dai.google.com/linear/hls/pa/event/xnyAMOsfSV2J1b-A3nROFQ/stream/4ddae584-853c-44d3-991c-8fb7016445d8:ATL/variant/4a67114449d85860f85a221caebb985a/bandwidth/416204.m3u8": {
-    "consecutive_dead": 8,
+    "consecutive_dead": 9,
     "http_code": 410,
     "status": "dead"
   },
   "https://daiconnect.com/live/hls/tvup/rk-cartoonclassics/578f4b7eb725168349ec0af81b21d388/index.m3u8": {
-    "consecutive_dead": 38,
+    "consecutive_dead": 39,
     "http_code": 404,
     "status": "dead"
   },
@@ -9106,8 +9096,8 @@
   },
   "https://dash2.antik.sk/live/test_trt_world_atktv/playlist.m3u8": {
     "consecutive_dead": 0,
-    "http_code": 200,
-    "status": "working"
+    "http_code": null,
+    "status": "uncertain"
   },
   "https://dash2.antik.sk/live/test_tvp_world/playlist.m3u8": {
     "consecutive_dead": 0,
@@ -9330,7 +9320,7 @@
     "status": "working"
   },
   "https://distro001-gb-hls1-prd.delivery.skycdp.com/easel_cdn/ngrp:weather_loop.stream_all/playlist.m3u8": {
-    "consecutive_dead": 5,
+    "consecutive_dead": 6,
     "http_code": 404,
     "status": "dead"
   },
@@ -9585,22 +9575,22 @@
     "status": "uncertain"
   },
   "https://edge-f.swagit.com/live/carlsbadca/live-3-a-1/playlist.m3u8": {
-    "consecutive_dead": 1,
+    "consecutive_dead": 2,
     "http_code": 404,
     "status": "dead"
   },
   "https://edge-f.swagit.com/live/chinohillsca/live-1-a/playlist.m3u8": {
-    "consecutive_dead": 1,
+    "consecutive_dead": 2,
     "http_code": 404,
     "status": "dead"
   },
   "https://edge-f.swagit.com/live/fernandinabeachfl/live-1-a/playlist.m3u8": {
-    "consecutive_dead": 1,
+    "consecutive_dead": 2,
     "http_code": 404,
     "status": "dead"
   },
   "https://edge-f.swagit.com/live/fortpiercefl/live-1-a/playlist.m3u8": {
-    "consecutive_dead": 1,
+    "consecutive_dead": 2,
     "http_code": 404,
     "status": "dead"
   },
@@ -9610,22 +9600,22 @@
     "status": "uncertain"
   },
   "https://edge-f.swagit.com/live/glendaleaz/live-1-a-1/playlist.m3u8": {
-    "consecutive_dead": 1,
+    "consecutive_dead": 2,
     "http_code": 404,
     "status": "dead"
   },
   "https://edge-f.swagit.com/live/miamibeachfl/live-1-a/playlist.m3u8": {
-    "consecutive_dead": 1,
+    "consecutive_dead": 2,
     "http_code": 404,
     "status": "dead"
   },
   "https://edge-f.swagit.com/live/sanantoniotx/live-1-a/playlist.m3u8": {
-    "consecutive_dead": 1,
+    "consecutive_dead": 2,
     "http_code": 404,
     "status": "dead"
   },
   "https://edge-f.swagit.com/live/sanantoniotx/live-2-a/playlist.m3u8": {
-    "consecutive_dead": 2,
+    "consecutive_dead": 3,
     "http_code": 404,
     "status": "dead"
   },
@@ -9860,7 +9850,7 @@
     "status": "uncertain"
   },
   "https://fl-dvr.iptvcdn.tv/chid_1/playlist.m3u8": {
-    "consecutive_dead": 12,
+    "consecutive_dead": 13,
     "http_code": 404,
     "status": "dead"
   },
@@ -10130,7 +10120,7 @@
     "status": "working"
   },
   "https://g2qd3exjy7an-hls-live.5centscdn.com/gtvghana/ghanaweb.stream/playlist.m3u8": {
-    "consecutive_dead": 4,
+    "consecutive_dead": 5,
     "http_code": 404,
     "status": "dead"
   },
@@ -10150,7 +10140,7 @@
     "status": "working"
   },
   "https://glorystartv.live/Overcomers/index.m3u8": {
-    "consecutive_dead": 74,
+    "consecutive_dead": 75,
     "http_code": 404,
     "status": "dead"
   },
@@ -10165,137 +10155,137 @@
     "status": "working"
   },
   "https://goliveafrica.media:9998/live/62580b337c021/index.m3u8": {
-    "consecutive_dead": 46,
+    "consecutive_dead": 47,
     "http_code": 404,
     "status": "dead"
   },
   "https://goliveafrica.media:9998/live/62580d78ac508/index.m3u8": {
-    "consecutive_dead": 46,
+    "consecutive_dead": 47,
     "http_code": 404,
     "status": "dead"
   },
   "https://goliveafrica.media:9998/live/62580e144eb43/index.m3u8": {
-    "consecutive_dead": 11,
+    "consecutive_dead": 12,
     "http_code": 404,
     "status": "dead"
   },
   "https://goliveafrica.media:9998/live/625816e585a2b/index.m3u8": {
-    "consecutive_dead": 46,
+    "consecutive_dead": 47,
     "http_code": 404,
     "status": "dead"
   },
   "https://goliveafrica.media:9998/live/627d06e001aaf/index.m3u8": {
-    "consecutive_dead": 46,
+    "consecutive_dead": 47,
     "http_code": 404,
     "status": "dead"
   },
   "https://goliveafrica.media:9998/live/627e198474bd1/index.m3u8": {
-    "consecutive_dead": 46,
+    "consecutive_dead": 47,
     "http_code": 404,
     "status": "dead"
   },
   "https://goliveafrica.media:9998/live/628e5c1991061/index.m3u8": {
-    "consecutive_dead": 1,
-    "http_code": 404,
-    "status": "dead"
+    "consecutive_dead": 0,
+    "http_code": 200,
+    "status": "working"
   },
   "https://goliveafrica.media:9998/live/62f643cdca8cf/index.m3u8": {
-    "consecutive_dead": 46,
+    "consecutive_dead": 47,
     "http_code": 404,
     "status": "dead"
   },
   "https://goliveafrica.media:9998/live/634adc0806f2b/index.m3u8": {
-    "consecutive_dead": 46,
+    "consecutive_dead": 47,
     "http_code": 404,
     "status": "dead"
   },
   "https://goliveafrica.media:9998/live/636dedfa327d7/index.m3u8": {
-    "consecutive_dead": 46,
+    "consecutive_dead": 47,
     "http_code": 404,
     "status": "dead"
   },
   "https://goliveafrica.media:9998/live/638da5440743c/index.m3u8": {
-    "consecutive_dead": 46,
+    "consecutive_dead": 47,
     "http_code": 404,
     "status": "dead"
   },
   "https://goliveafrica.media:9998/live/64227f58b8413/index.m3u8": {
-    "consecutive_dead": 11,
+    "consecutive_dead": 12,
     "http_code": 404,
     "status": "dead"
   },
   "https://goliveafrica.media:9998/live/6425a6efa15c8/index.m3u8": {
-    "consecutive_dead": 46,
+    "consecutive_dead": 47,
     "http_code": 404,
     "status": "dead"
   },
   "https://goliveafrica.media:9998/live/644e07abdc1d3/index.m3u8": {
-    "consecutive_dead": 46,
+    "consecutive_dead": 47,
     "http_code": 404,
     "status": "dead"
   },
   "https://goliveafrica.media:9998/live/646c92d07b16c/index.m3u8": {
-    "consecutive_dead": 46,
+    "consecutive_dead": 47,
     "http_code": 404,
     "status": "dead"
   },
   "https://goliveafrica.media:9998/live/647460ac1ddd6/index.m3u8": {
-    "consecutive_dead": 46,
+    "consecutive_dead": 47,
     "http_code": 404,
     "status": "dead"
   },
   "https://goliveafrica.media:9998/live/64873b6222c93/index.m3u8": {
-    "consecutive_dead": 46,
+    "consecutive_dead": 47,
     "http_code": 404,
     "status": "dead"
   },
   "https://goliveafrica.media:9998/live/64a26e4dd21a3/index.m3u8": {
-    "consecutive_dead": 46,
+    "consecutive_dead": 47,
     "http_code": 404,
     "status": "dead"
   },
   "https://goliveafrica.media:9998/live/64a98a7eac12a/index.m3u8": {
-    "consecutive_dead": 46,
+    "consecutive_dead": 47,
     "http_code": 404,
     "status": "dead"
   },
   "https://goliveafrica.media:9998/live/64ada04aa7678/index.m3u8": {
-    "consecutive_dead": 46,
+    "consecutive_dead": 47,
     "http_code": 404,
     "status": "dead"
   },
   "https://goliveafrica.media:9998/live/64d21e682fd26/index.m3u8": {
-    "consecutive_dead": 46,
+    "consecutive_dead": 47,
     "http_code": 404,
     "status": "dead"
   },
   "https://goliveafrica.media:9998/live/64ede813cfe1a/index.m3u8": {
-    "consecutive_dead": 46,
+    "consecutive_dead": 47,
     "http_code": 404,
     "status": "dead"
   },
   "https://goliveafrica.media:9998/live/650452cf2ddb2/index.m3u8": {
-    "consecutive_dead": 46,
+    "consecutive_dead": 47,
     "http_code": 404,
     "status": "dead"
   },
   "https://goliveafrica.media:9998/live/6516be24a6bac/index.m3u8": {
-    "consecutive_dead": 46,
+    "consecutive_dead": 47,
     "http_code": 404,
     "status": "dead"
   },
   "https://goliveafrica.media:9998/live/6593c35f9c090/index.m3u8": {
-    "consecutive_dead": 46,
+    "consecutive_dead": 47,
     "http_code": 404,
     "status": "dead"
   },
   "https://goliveafrica.media:9998/live/659a7f33bed3f/index.m3u8": {
-    "consecutive_dead": 46,
+    "consecutive_dead": 47,
     "http_code": 404,
     "status": "dead"
   },
   "https://goliveafrica.media:9998/live/65d8475d1e6cb/index.m3u8": {
-    "consecutive_dead": 46,
+    "consecutive_dead": 47,
     "http_code": 404,
     "status": "dead"
   },
@@ -10330,7 +10320,7 @@
     "status": "working"
   },
   "https://gzttv-live.lg.mncdn.com/gzttv/gzttv/playlist.m3u8": {
-    "consecutive_dead": 73,
+    "consecutive_dead": 74,
     "http_code": 404,
     "status": "dead"
   },
@@ -10350,9 +10340,9 @@
     "status": "working"
   },
   "https://halalondon-live.ercdn.net/halalondon/halalondon.m3u8": {
-    "consecutive_dead": 0,
-    "http_code": 200,
-    "status": "working"
+    "consecutive_dead": 1,
+    "http_code": 404,
+    "status": "dead"
   },
   "https://hls-1zdhtxpm-livepush.akamaized.net/live_cdn/nsM12Xw0C1xXdJ/em0Wx71z-ec6EWJb/rewind-3600.m3u8": {
     "consecutive_dead": 0,
@@ -10365,7 +10355,7 @@
     "status": "working"
   },
   "https://hls-live-media-gc.cdn01.net/mpegts/232076_1278310/gNLf8P8wQsQG5Xo6J_cBuA/1796195571/media_mpegts_0.m3u8": {
-    "consecutive_dead": 11,
+    "consecutive_dead": 12,
     "http_code": 410,
     "status": "dead"
   },
@@ -10440,7 +10430,7 @@
     "status": "working"
   },
   "https://hls.lulzy.eu/vxmas_1080/index.m3u8": {
-    "consecutive_dead": 6,
+    "consecutive_dead": 7,
     "http_code": 404,
     "status": "dead"
   },
@@ -10485,7 +10475,7 @@
     "status": "working"
   },
   "https://hls2.nbcplus.na/hls/high_nbc1.m3u8": {
-    "consecutive_dead": 19,
+    "consecutive_dead": 20,
     "http_code": 404,
     "status": "dead"
   },
@@ -10550,17 +10540,17 @@
     "status": "working"
   },
   "https://i.mjh.nz/.r/10-nick-jr.m3u8": {
-    "consecutive_dead": 3,
+    "consecutive_dead": 4,
     "http_code": 404,
     "status": "dead"
   },
   "https://i.mjh.nz/.r/10-nicktoons-90s.m3u8": {
-    "consecutive_dead": 3,
+    "consecutive_dead": 4,
     "http_code": 404,
     "status": "dead"
   },
   "https://i.mjh.nz/.r/10-nicktoons.m3u8": {
-    "consecutive_dead": 3,
+    "consecutive_dead": 4,
     "http_code": 404,
     "status": "dead"
   },
@@ -10655,7 +10645,7 @@
     "status": "working"
   },
   "https://janus.xpbroadcasting.com:8443/hls/popworld.m3u8": {
-    "consecutive_dead": 1,
+    "consecutive_dead": 2,
     "http_code": 404,
     "status": "dead"
   },
@@ -11760,7 +11750,7 @@
     "status": "working"
   },
   "https://jmp2.uk/plu-60e5ea9a9bb4200008376f76.m3u8": {
-    "consecutive_dead": 11,
+    "consecutive_dead": 12,
     "http_code": 404,
     "status": "dead"
   },
@@ -14974,6 +14964,11 @@
     "http_code": 200,
     "status": "working"
   },
+  "https://jmp2.uk/stvp-USBD42000073E": {
+    "consecutive_dead": 0,
+    "http_code": 200,
+    "status": "working"
+  },
   "https://jstre.am/live/jsl:0sUSK6VA7GT.m3u8": {
     "consecutive_dead": 0,
     "http_code": 200,
@@ -15300,7 +15295,7 @@
     "status": "working"
   },
   "https://lin10.isilive.ca/live/gainesville/live/index.m3u8": {
-    "consecutive_dead": 72,
+    "consecutive_dead": 73,
     "http_code": 404,
     "status": "dead"
   },
@@ -15611,8 +15606,8 @@
   },
   "https://live-saha.cdnvideo.ru/saha/saha/playlist.m3u8": {
     "consecutive_dead": 0,
-    "http_code": null,
-    "status": "uncertain"
+    "http_code": 200,
+    "status": "working"
   },
   "https://live-streaming-mcdn.api.graylive.quickplay.com/woio-xos1-input-1/woio-xos1-input-1.isml/woio-xos1-input-1-audio_eng=96000-video=388000.m3u8": {
     "consecutive_dead": 0,
@@ -15661,8 +15656,8 @@
   },
   "https://live.approvaltv.com/approvaltv/index.m3u8": {
     "consecutive_dead": 0,
-    "http_code": 200,
-    "status": "working"
+    "http_code": null,
+    "status": "uncertain"
   },
   "https://live.azenagroup.com/zenith/index.ll.m3u8": {
     "consecutive_dead": 0,
@@ -15685,7 +15680,7 @@
     "status": "working"
   },
   "https://live.cltv36.tv:5443/LiveApp/streams/cltvlive.m3u8": {
-    "consecutive_dead": 9,
+    "consecutive_dead": 10,
     "http_code": 404,
     "status": "dead"
   },
@@ -15695,12 +15690,12 @@
     "status": "uncertain"
   },
   "https://live.eac-news.com/LiveApp/streams/eacnews.m3u8": {
-    "consecutive_dead": 1,
+    "consecutive_dead": 2,
     "http_code": 404,
     "status": "dead"
   },
   "https://live.esteem.africa/kstv/hls/0/stream.m3u8": {
-    "consecutive_dead": 64,
+    "consecutive_dead": 65,
     "http_code": 404,
     "status": "dead"
   },
@@ -15815,7 +15810,7 @@
     "status": "uncertain"
   },
   "https://live.seminolecountyfl.gov/live-2/live/stream-1/live.m3u8": {
-    "consecutive_dead": 93,
+    "consecutive_dead": 94,
     "http_code": 404,
     "status": "dead"
   },
@@ -15940,7 +15935,7 @@
     "status": "working"
   },
   "https://live8fd.lakewood.org/live-2/live/live.m3u8": {
-    "consecutive_dead": 93,
+    "consecutive_dead": 94,
     "http_code": 404,
     "status": "dead"
   },
@@ -15990,12 +15985,12 @@
     "status": "working"
   },
   "https://livecdn.use1-0004.jwplive.com/live/sites/Yal8cmyO/media/fCGf6ROk/live.isml/.m3u8": {
-    "consecutive_dead": 93,
+    "consecutive_dead": 94,
     "http_code": 404,
     "status": "dead"
   },
   "https://livecdn.use1-0004.jwplive.com/live/sites/Yal8cmyO/media/yfFI83Xz/live.isml/.m3u8": {
-    "consecutive_dead": 93,
+    "consecutive_dead": 94,
     "http_code": 404,
     "status": "dead"
   },
@@ -16005,7 +16000,7 @@
     "status": "working"
   },
   "https://livechannel.mdc.akamaized.net/stitch/livechannel/1341/master1400000.m3u8;session=live_stream_1341": {
-    "consecutive_dead": 93,
+    "consecutive_dead": 94,
     "http_code": 404,
     "status": "dead"
   },
@@ -16040,7 +16035,7 @@
     "status": "restricted"
   },
   "https://livestream-us-east-edge-2.granicusops.com/live/cypressca/live-1-a/playlist.m3u8": {
-    "consecutive_dead": 1,
+    "consecutive_dead": 2,
     "http_code": 404,
     "status": "dead"
   },
@@ -16504,6 +16499,11 @@
     "http_code": 200,
     "status": "working"
   },
+  "https://m1.livecdn.io/redirect/cycnow.com/cyc.smil?type=m3u8": {
+    "consecutive_dead": 0,
+    "http_code": 200,
+    "status": "working"
+  },
   "https://m1b2.worldcast.tv/dancetelevisionone/dancetelevisionone.m3u8": {
     "consecutive_dead": 0,
     "http_code": 200,
@@ -16601,8 +16601,8 @@
   },
   "https://mdc.ott.alticeusa.net/live4.ott.optimum.net/live4-uploads/N12HH_A1/index_new.m3u8?omap=https": {
     "consecutive_dead": 0,
-    "http_code": 200,
-    "status": "working"
+    "http_code": 408,
+    "status": "restricted"
   },
   "https://mdc.ott.alticeusa.net/live4.ott.optimum.net/live4-uploads/N12JH_CENT_A1/index_new.m3u8?omap=https": {
     "consecutive_dead": 0,
@@ -16611,13 +16611,13 @@
   },
   "https://mdc.ott.alticeusa.net/live4.ott.optimum.net/live4-uploads/N12KH_A1/index_new.m3u8?omap=https": {
     "consecutive_dead": 0,
-    "http_code": 200,
-    "status": "working"
+    "http_code": 408,
+    "status": "restricted"
   },
   "https://mdc.ott.alticeusa.net/live4.ott.optimum.net/live4-uploads/N12LH_WEST_A1/index_new.m3u8?omap=https": {
     "consecutive_dead": 0,
-    "http_code": 200,
-    "status": "working"
+    "http_code": 408,
+    "status": "restricted"
   },
   "https://mdc.ott.alticeusa.net/live4.ott.optimum.net/live4-uploads/N12PLUS_H_CT_A1/index_new.m3u8": {
     "consecutive_dead": 0,
@@ -16626,13 +16626,13 @@
   },
   "https://mdc.ott.alticeusa.net/live4.ott.optimum.net/live4-uploads/N12PLUS_H_LI_A1/index_new.m3u8": {
     "consecutive_dead": 0,
-    "http_code": 200,
-    "status": "working"
+    "http_code": 408,
+    "status": "restricted"
   },
   "https://mdc.ott.alticeusa.net/live4.ott.optimum.net/live4-uploads/N12PLUS_H_NJ_A1/index_new.m3u8": {
     "consecutive_dead": 0,
-    "http_code": 200,
-    "status": "working"
+    "http_code": 400,
+    "status": "restricted"
   },
   "https://mdc.ott.alticeusa.net/live4.ott.optimum.net/live4-uploads/N12PLUS_H_NYC_A1/index_new.m3u8": {
     "consecutive_dead": 0,
@@ -16641,18 +16641,18 @@
   },
   "https://mdc.ott.alticeusa.net/live4.ott.optimum.net/live4-uploads/N12PLUS_H_WC_A1/index_new.m3u8": {
     "consecutive_dead": 0,
-    "http_code": 200,
-    "status": "working"
+    "http_code": 400,
+    "status": "restricted"
   },
   "https://mdc.ott.alticeusa.net/live4.ott.optimum.net/live4-uploads/N12WH_A1/index_new.m3u8?omap=https": {
     "consecutive_dead": 0,
-    "http_code": 200,
-    "status": "working"
+    "http_code": 408,
+    "status": "restricted"
   },
   "https://mdc.ott.alticeusa.net/live4.ott.optimum.net/live4-uploads/N12XH_A1/index_new.m3u8?omap=https": {
     "consecutive_dead": 0,
-    "http_code": 200,
-    "status": "working"
+    "http_code": 408,
+    "status": "restricted"
   },
   "https://mdc4.ott.alticeusa.net/live4.ott.optimum.net/live4-uploads/N12LH_WEST_A1/index_new.m3u8": {
     "consecutive_dead": 0,
@@ -16715,7 +16715,7 @@
     "status": "working"
   },
   "https://media2.streambrothers.com:19360/8028/8028.m3u8": {
-    "consecutive_dead": 93,
+    "consecutive_dead": 94,
     "http_code": 404,
     "status": "dead"
   },
@@ -16755,7 +16755,7 @@
     "status": "working"
   },
   "https://mmtvs.exliatycl.online/mchannel/stream.m3u8": {
-    "consecutive_dead": 1,
+    "consecutive_dead": 2,
     "http_code": 404,
     "status": "dead"
   },
@@ -16786,8 +16786,8 @@
   },
   "https://mrtvott.com/cache/MITV/master.m3u8": {
     "consecutive_dead": 0,
-    "http_code": null,
-    "status": "uncertain"
+    "http_code": 200,
+    "status": "working"
   },
   "https://mst3k-roku.amagi.tv/playlist.m3u8": {
     "consecutive_dead": 0,
@@ -16825,14 +16825,14 @@
     "status": "working"
   },
   "https://mumbai-edge.smartplaytv.in/DDSportsHD/index.m3u8": {
-    "consecutive_dead": 0,
-    "http_code": 200,
-    "status": "working"
+    "consecutive_dead": 1,
+    "http_code": 404,
+    "status": "dead"
   },
   "https://mumbai-edge.smartplaytv.in/DDUrdu/index.m3u8": {
-    "consecutive_dead": 0,
-    "http_code": 200,
-    "status": "working"
+    "consecutive_dead": 1,
+    "http_code": 404,
+    "status": "dead"
   },
   "https://mumbai-edge.smartplaytv.in/HappyKids/index.m3u8": {
     "consecutive_dead": 0,
@@ -16955,9 +16955,9 @@
     "status": "working"
   },
   "https://mumt05.tangotv.in/87NeALx2EWTN/index.m3u8": {
-    "consecutive_dead": 0,
-    "http_code": 200,
-    "status": "working"
+    "consecutive_dead": 1,
+    "http_code": 404,
+    "status": "dead"
   },
   "https://mumt05.tangotv.in/87NeALx2INDIAAHEAD/index.m3u8": {
     "consecutive_dead": 0,
@@ -16975,9 +16975,9 @@
     "status": "working"
   },
   "https://mumt07.tangotv.in/zHjX9OFlBHARATEXPRESS/index.m3u8": {
-    "consecutive_dead": 1,
-    "http_code": 404,
-    "status": "dead"
+    "consecutive_dead": 0,
+    "http_code": 200,
+    "status": "working"
   },
   "https://mumt07.tangotv.in/zHjX9OFlNHKWORLD/index.m3u8": {
     "consecutive_dead": 0,
@@ -17725,7 +17725,7 @@
     "status": "working"
   },
   "https://play-sh.quklive.com/live/1780907795235397.m3u8": {
-    "consecutive_dead": 93,
+    "consecutive_dead": 94,
     "http_code": 404,
     "status": "dead"
   },
@@ -17760,9 +17760,9 @@
     "status": "working"
   },
   "https://playout.vidiyo.com/api/v1/streams/5102dc262c0f002feeae12cb460b930e92c05996e6aab9a08d48a72b103759df/playlist/480p.m3u8": {
-    "consecutive_dead": 0,
-    "http_code": 503,
-    "status": "restricted"
+    "consecutive_dead": 1,
+    "http_code": 404,
+    "status": "dead"
   },
   "https://playout.vidiyo.com/api/v1/streams/m9a4ueygv2dtetpxmjicauwey8mn3e0c/playlist/1080p.m3u8": {
     "consecutive_dead": 0,
@@ -17989,6 +17989,21 @@
     "http_code": 200,
     "status": "working"
   },
+  "https://r.il.cdn-redge.media/livehls/oil/freetv/live/daily_drama/live.livx/playlist.m3u8": {
+    "consecutive_dead": 0,
+    "http_code": 200,
+    "status": "working"
+  },
+  "https://r.il.cdn-redge.media/livehls/oil/freetv/live/feel_good/live.livx/playlist.m3u8": {
+    "consecutive_dead": 0,
+    "http_code": 200,
+    "status": "working"
+  },
+  "https://r.il.cdn-redge.media/livehls/oil/freetv/live/karaoke/live.livx/playlist.m3u8": {
+    "consecutive_dead": 0,
+    "http_code": 200,
+    "status": "working"
+  },
   "https://raajjetv.yarr-myn.workers.dev/RaajjeTv.m3u8": {
     "consecutive_dead": 0,
     "http_code": 200,
@@ -18030,7 +18045,7 @@
     "status": "working"
   },
   "https://rarelivetv8080.neocities.org/USA_KARTOON_CHANNEL/index.m3u8": {
-    "consecutive_dead": 71,
+    "consecutive_dead": 72,
     "http_code": 404,
     "status": "dead"
   },
@@ -18070,7 +18085,7 @@
     "status": "working"
   },
   "https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master_3360.m3u8": {
-    "consecutive_dead": 4,
+    "consecutive_dead": 5,
     "http_code": 404,
     "status": "dead"
   },
@@ -18430,7 +18445,7 @@
     "status": "restricted"
   },
   "https://reflector.watchtstv.com/hls/livestream.m3u8": {
-    "consecutive_dead": 14,
+    "consecutive_dead": 15,
     "http_code": 404,
     "status": "dead"
   },
@@ -18570,9 +18585,9 @@
     "status": "working"
   },
   "https://rpn.bozztv.com/gusa/gusa-celebrityscene/index.m3u8": {
-    "consecutive_dead": 1,
-    "http_code": 404,
-    "status": "dead"
+    "consecutive_dead": 0,
+    "http_code": 200,
+    "status": "working"
   },
   "https://rpn.bozztv.com/gusa/gusa-chefchampion/index.m3u8": {
     "consecutive_dead": 0,
@@ -18815,7 +18830,7 @@
     "status": "working"
   },
   "https://rtmpcontrol.com:1936/atvplus/ngrp:atvplus_all/playlist.m3u8": {
-    "consecutive_dead": 74,
+    "consecutive_dead": 75,
     "http_code": 404,
     "status": "dead"
   },
@@ -18835,7 +18850,7 @@
     "status": "working"
   },
   "https://rumble.com/live-hls/6v67mu/playlist.m3u8": {
-    "consecutive_dead": 44,
+    "consecutive_dead": 45,
     "http_code": 404,
     "status": "dead"
   },
@@ -18955,9 +18970,9 @@
     "status": "restricted"
   },
   "https://samitaorigin.tangotv.in/EWTN/SAMITAORIGIN/index.m3u8": {
-    "consecutive_dead": 0,
-    "http_code": 200,
-    "status": "working"
+    "consecutive_dead": 1,
+    "http_code": 404,
+    "status": "dead"
   },
   "https://samitaorigin.tangotv.in/GRACETV/SAMITAORIGIN/index.m3u8": {
     "consecutive_dead": 0,
@@ -19055,7 +19070,7 @@
     "status": "working"
   },
   "https://securestream9.champds.com/LIVE/RockyHillCTLIVE/RockyHillCTLIVE.m3u8": {
-    "consecutive_dead": 93,
+    "consecutive_dead": 94,
     "http_code": 404,
     "status": "dead"
   },
@@ -19240,12 +19255,12 @@
     "status": "restricted"
   },
   "https://stream-134630.castr.net/5fe35eae8c53540cab83659a/live_12bb7dc0590211f1951119e8afeb4224/index.m3u8": {
-    "consecutive_dead": 17,
+    "consecutive_dead": 18,
     "http_code": 404,
     "status": "dead"
   },
   "https://stream-134630.castr.net/5fe35eae8c53540cab83659a/live_31dabe40323511f08b8efff0016f3b67/index.m3u8": {
-    "consecutive_dead": 93,
+    "consecutive_dead": 94,
     "http_code": 404,
     "status": "dead"
   },
@@ -19255,7 +19270,7 @@
     "status": "working"
   },
   "https://stream-207076.castr.net/651b2d8bde8119abf5dabf19/live_2e935360c78c11eea7a2615e1a7388f3/index.m3u8": {
-    "consecutive_dead": 93,
+    "consecutive_dead": 94,
     "http_code": 404,
     "status": "dead"
   },
@@ -19285,7 +19300,7 @@
     "status": "working"
   },
   "https://stream-server9-jupiter.muxlive.com/hls/gctvghana/index.m3u8": {
-    "consecutive_dead": 6,
+    "consecutive_dead": 7,
     "http_code": 404,
     "status": "dead"
   },
@@ -19450,9 +19465,9 @@
     "status": "working"
   },
   "https://stream.berosat.live/hls/monde24h-tv-index/monde24h-tv-index.m3u8": {
-    "consecutive_dead": 10,
-    "http_code": 404,
-    "status": "dead"
+    "consecutive_dead": 0,
+    "http_code": 200,
+    "status": "working"
   },
   "https://stream.bizzmedia.biz/bizz_tv/index.m3u8": {
     "consecutive_dead": 0,
@@ -19460,12 +19475,12 @@
     "status": "working"
   },
   "https://stream.castr.com/6463248048d6cd3e143655b2/live_43351ad0f3b411ed81c78fcc31887c54/index.fmp4.m3u8": {
-    "consecutive_dead": 93,
+    "consecutive_dead": 94,
     "http_code": 404,
     "status": "dead"
   },
   "https://stream.castr.com/65dee3aad6beacddbd6cd1af/live_21e811c0d60d11eeaa1a471c2c967e4a/index.m3u8": {
-    "consecutive_dead": 93,
+    "consecutive_dead": 94,
     "http_code": 404,
     "status": "dead"
   },
@@ -19560,7 +19575,7 @@
     "status": "working"
   },
   "https://stream.swagit.com/live-edge/hastingsonhudsonny/smil:std-4x3-1-a/playlist.m3u8": {
-    "consecutive_dead": 1,
+    "consecutive_dead": 2,
     "http_code": 404,
     "status": "dead"
   },
@@ -19575,9 +19590,9 @@
     "status": "uncertain"
   },
   "https://stream.swagit.com/live-edge/whiteplainsny/smil:std-4x3-1-b/playlist.m3u8": {
-    "consecutive_dead": 1,
-    "http_code": 404,
-    "status": "dead"
+    "consecutive_dead": 0,
+    "http_code": null,
+    "status": "uncertain"
   },
   "https://stream.swamiji.tv/YogaIPTV/smil:YogaStream.smil/playlist.m3u8": {
     "consecutive_dead": 0,
@@ -19671,13 +19686,13 @@
   },
   "https://streamer1.connectto.com/AABC_WEB_1201/index.m3u8": {
     "consecutive_dead": 0,
-    "http_code": null,
-    "status": "uncertain"
+    "http_code": 200,
+    "status": "working"
   },
   "https://streamer1.connectto.com/AMGA_WEB_1202/playlist.m3u8": {
     "consecutive_dead": 0,
-    "http_code": null,
-    "status": "uncertain"
+    "http_code": 200,
+    "status": "working"
   },
   "https://streamer1.nexgen.bz/GUADALUPE_MEDIA/index.m3u8": {
     "consecutive_dead": 0,
@@ -19765,7 +19780,7 @@
     "status": "working"
   },
   "https://streammix.alsolnet.com/hyperadio/live/playlist.m3u8": {
-    "consecutive_dead": 10,
+    "consecutive_dead": 11,
     "http_code": 404,
     "status": "dead"
   },
@@ -19831,8 +19846,8 @@
   },
   "https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/fdd6f243-f971-4a1a-9510-97ac01d6b37f/manifest.m3u8": {
     "consecutive_dead": 0,
-    "http_code": 503,
-    "status": "restricted"
+    "http_code": 200,
+    "status": "working"
   },
   "https://streams2.sofast.tv/vglive-sk-231198/index.m3u8": {
     "consecutive_dead": 0,
@@ -20216,8 +20231,8 @@
   },
   "https://tv.bigicloud.com/hls/approvaltv/approvaltv.m3u8": {
     "consecutive_dead": 0,
-    "http_code": 200,
-    "status": "working"
+    "http_code": null,
+    "status": "uncertain"
   },
   "https://tv.ihypnosis.org.uk/live/index.m3u8": {
     "consecutive_dead": 0,
@@ -20279,13 +20294,18 @@
     "http_code": null,
     "status": "uncertain"
   },
+  "https://tvs.kasumay.international/hls/radioalsaceintl.m3u8": {
+    "consecutive_dead": 0,
+    "http_code": 200,
+    "status": "working"
+  },
   "https://tvsen1.aynaott.com/shn6jGTk/index.m3u8": {
     "consecutive_dead": 0,
     "http_code": 200,
     "status": "working"
   },
   "https://tvsen3.aynaott.com/P2fJzfsg/index.m3u8": {
-    "consecutive_dead": 5,
+    "consecutive_dead": 6,
     "http_code": 404,
     "status": "dead"
   },
@@ -20305,12 +20325,12 @@
     "status": "uncertain"
   },
   "https://tvsen5.aynaott.com/willowhd/index.m3u8": {
-    "consecutive_dead": 5,
+    "consecutive_dead": 6,
     "http_code": 404,
     "status": "dead"
   },
   "https://tvsen6.aynaott.com/MarqueeSportsNetwork/index.m3u8": {
-    "consecutive_dead": 5,
+    "consecutive_dead": 6,
     "http_code": 404,
     "status": "dead"
   },
@@ -20325,7 +20345,7 @@
     "status": "working"
   },
   "https://tvsen6.aynaott.com/beinsports/index.m3u8": {
-    "consecutive_dead": 5,
+    "consecutive_dead": 6,
     "http_code": 404,
     "status": "dead"
   },
@@ -20335,32 +20355,32 @@
     "status": "working"
   },
   "https://tvsen6.aynaott.com/cnn/index.m3u8": {
-    "consecutive_dead": 5,
+    "consecutive_dead": 6,
     "http_code": 404,
     "status": "dead"
   },
   "https://tvsen6.aynaott.com/cp24/index.m3u8": {
-    "consecutive_dead": 5,
+    "consecutive_dead": 6,
     "http_code": 404,
     "status": "dead"
   },
   "https://tvsen6.aynaott.com/foxbusiness/index.m3u8": {
-    "consecutive_dead": 5,
+    "consecutive_dead": 6,
     "http_code": 404,
     "status": "dead"
   },
   "https://tvsen6.aynaott.com/foxnews/index.m3u8": {
-    "consecutive_dead": 5,
+    "consecutive_dead": 6,
     "http_code": 404,
     "status": "dead"
   },
   "https://tvsen6.aynaott.com/golfchannel/index.m3u8": {
-    "consecutive_dead": 5,
+    "consecutive_dead": 6,
     "http_code": 404,
     "status": "dead"
   },
   "https://tvsen6.aynaott.com/msnbc/index.m3u8": {
-    "consecutive_dead": 5,
+    "consecutive_dead": 6,
     "http_code": 404,
     "status": "dead"
   },
@@ -20375,9 +20395,9 @@
     "status": "working"
   },
   "https://tvsen7.aynaott.com/rEBp38Ax/index.m3u8": {
-    "consecutive_dead": 0,
-    "http_code": 403,
-    "status": "restricted"
+    "consecutive_dead": 1,
+    "http_code": 404,
+    "status": "dead"
   },
   "https://tvsen7.aynascope.net/foxsports1/index.m3u8": {
     "consecutive_dead": 0,
@@ -20516,8 +20536,8 @@
   },
   "https://v2.tustreaming.cl/chilechannel/index.m3u8": {
     "consecutive_dead": 0,
-    "http_code": 200,
-    "status": "working"
+    "http_code": 503,
+    "status": "restricted"
   },
   "https://v2.uk.live.s4c-cdn.co.uk/out/v1/S4C/UK_TX/uk_live/uk-tx-dvb.mpd": {
     "consecutive_dead": 0,
@@ -20865,7 +20885,7 @@
     "status": "working"
   },
   "https://video1.getstreamhosting.com:1936/8122/8122/playlist.m3u8": {
-    "consecutive_dead": 35,
+    "consecutive_dead": 36,
     "http_code": 404,
     "status": "dead"
   },
@@ -20875,7 +20895,7 @@
     "status": "working"
   },
   "https://video1.getstreamhosting.com:1936/8318/8318/playlist.m3u8": {
-    "consecutive_dead": 63,
+    "consecutive_dead": 64,
     "http_code": 404,
     "status": "dead"
   },
@@ -21015,12 +21035,12 @@
     "status": "working"
   },
   "https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_027/Stream/playlist.m3u8": {
-    "consecutive_dead": 32,
+    "consecutive_dead": 33,
     "http_code": 404,
     "status": "dead"
   },
   "https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_029/Stream/playlist.m3u8": {
-    "consecutive_dead": 9,
+    "consecutive_dead": 10,
     "http_code": 404,
     "status": "dead"
   },
@@ -21066,8 +21086,8 @@
   },
   "https://vmttv.dpdns.org/tv360?id=davinci-hd": {
     "consecutive_dead": 0,
-    "http_code": 200,
-    "status": "working"
+    "http_code": null,
+    "status": "uncertain"
   },
   "https://voa-ingest.akamaized.net/hls/live/2033874/tvmc06/playlist.m3u8": {
     "consecutive_dead": 0,
@@ -21790,7 +21810,7 @@
     "status": "working"
   },
   "https://witn.cablecast.tv/live-4/live/live.m3u8": {
-    "consecutive_dead": 53,
+    "consecutive_dead": 54,
     "http_code": 404,
     "status": "dead"
   },
@@ -22025,12 +22045,12 @@
     "status": "working"
   },
   "https://zns-edge1.streamcomedia.cloud/abr_parliamentarychannel/abr-parliament_streams/playlist.m3u8": {
-    "consecutive_dead": 93,
+    "consecutive_dead": 94,
     "http_code": 404,
     "status": "dead"
   },
   "https://zns-edge1.streamcomedia.cloud/znstv13/zns1080p_stream/playlist.m3u8": {
-    "consecutive_dead": 1,
+    "consecutive_dead": 2,
     "http_code": 404,
     "status": "dead"
   },
