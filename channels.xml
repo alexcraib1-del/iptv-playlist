@@ -45,6 +45,8 @@
   <channel site="bein.com" site_id="entertainment#22" lang="en" xmltv_id="BloombergTV.us@MiddleEast">22</channel>
   <channel site="bein.com" site_id="entertainment#28" lang="en" xmltv_id="DiscoveryChannelMiddleEastAfrica.us@SD">28</channel>
   <channel site="bein.com" site_id="entertainment#27" lang="en" xmltv_id="EuronewsEnglish.fr@SD">27</channel>
+  <channel site="bein.com" site_id="entertainment#14" lang="en" xmltv_id="FoodNetworkEMEA.us@SD">14</channel>
+  <channel site="bein.com" site_id="entertainment#15" lang="en" xmltv_id="HGTVArabia.us@SD">15</channel>
   <channel site="bein.com" site_id="entertainment#16" lang="en" xmltv_id="StarWorldMiddleEast.ae@SD">16</channel>
   <channel site="beinsports.com" site_id="1ACADCF1-DFAC-480B-872C-53D51FE1B45D" lang="en" xmltv_id="beINSPORTSXTRA.us@SD">beIN SPORTS XTRA</channel>
   <channel site="canalplus.com" site_id="#654" lang="en" xmltv_id="NHKWorldJapan.jp@SD">NHK WORLD-JAPAN</channel>
@@ -124,6 +126,7 @@
   <channel site="dstv.com" site_id="nga#332" lang="en" xmltv_id="TraceGospel.fr@SD">Trace Gospel</channel>
   <channel site="dstv.com" site_id="nga#333" lang="en" xmltv_id="TraceJama.fr@SD">Trace Jama</channel>
   <channel site="dstv.com" site_id="nga#348" lang="en" xmltv_id="EWTN.us@AfricaAsia">Eternal Word Television Network</channel>
+  <channel site="dstv.com" site_id="zaf#179" lang="en" xmltv_id="TravelChannelEMEA.uk@SD">Travel Channel</channel>
   <channel site="dstv.com" site_id="zaf#191" lang="en" xmltv_id="SABC1.za@SD">SABC 1 HD</channel>
   <channel site="dstv.com" site_id="zaf#192" lang="en" xmltv_id="SABC2.za@SD">SABC 2 HD</channel>
   <channel site="dstv.com" site_id="zaf#193" lang="en" xmltv_id="SABC3.za@SD">SABC 3 HD</channel>
@@ -135,6 +138,7 @@
   <channel site="dstv.com" site_id="zaf#326" lang="en" xmltv_id="TraceAfrica.fr@SD">TRACE Africa</channel>
   <channel site="dstv.com" site_id="zaf#407" lang="en" xmltv_id="RT.ru@SD">Russia Today</channel>
   <channel site="dtv8.net" site_id="#" lang="en" xmltv_id="DTV8.gy@SD">DTV-8</channel>
+  <channel site="elcinema.com" site_id="1275" lang="en" xmltv_id="NationalGeographicMiddleEast.uk@SD">National Geogra...</channel>
   <channel site="elcinema.com" site_id="1385" lang="en" xmltv_id="DijlahTV.iq@SD">Dijlah TV</channel>
   <channel site="entertainment.ie" site_id="bbc-four" lang="en" xmltv_id="BBCFour.uk@UK">BBC Four</channel>
   <channel site="entertainment.ie" site_id="bbc-one-ni" lang="en" xmltv_id="BBCOne.uk@NorthernIreland">BBC One NI</channel>
@@ -684,8 +688,10 @@
   <channel site="m.tv.sms.cz" site_id="Russian+Travel+Guide" lang="en" xmltv_id="RTGTV.ru@SD">Russian Travel Guide</channel>
   <channel site="m.tv.sms.cz" site_id="Trace+Sports" lang="en" xmltv_id="TraceSportStars.fr@HD">Trace Sports</channel>
   <channel site="m.tv.sms.cz" site_id="Wild+TV" lang="en" xmltv_id="WildTV.ca@SD">Wild TV</channel>
+  <channel site="melita.com" site_id="4cc8d963-e42b-431e-b4d0-730da5505f21" lang="en" xmltv_id="CartoonNetworkMENA.uk@SD">Cartoon Network</channel>
   <channel site="melita.com" site_id="6d7fbb66-a86a-46ef-9cb4-bee3594bfc39" lang="en" xmltv_id="HGTV.it@SD">HGTV HD</channel>
   <channel site="melita.com" site_id="9b2ff2da-b9d9-4ef7-be19-c16f7b6981f3" lang="en" xmltv_id="Eurosport1.fr@France">Eurosport HD</channel>
+  <channel site="melita.com" site_id="214cf4b1-2b21-4da7-90d1-a5bf2f288d7b" lang="en" xmltv_id="InvestigationDiscoveryEurope.us@SD">ID HD</channel>
   <channel site="melita.com" site_id="3e2db904-efad-4904-ab64-7d1ddabb251f" lang="en" xmltv_id="DisneyChannelEMEA.uk@SD">Disney Channel</channel>
   <channel site="melita.com" site_id="024900dd-988d-4875-b86d-b1615556dfe4" lang="en" xmltv_id="GODTV.uk@SD">GOD TV</channel>
   <channel site="melita.com" site_id="90866e92-bb52-4842-b00d-ae2bad9dfec6" lang="en" xmltv_id="SmashTV.mt@SD">Smash TV</channel>
@@ -739,8 +745,11 @@
   <channel site="osn.com" site_id="212" lang="en" xmltv_id="CrimePlusInvestigation.us@SD">C &amp; I</channel>
   <channel site="osn.com" site_id="305" lang="en" xmltv_id="MotorvisionPlus.de@SD">MOTORVISION</channel>
   <channel site="osn.com" site_id="5663" lang="en" xmltv_id="NickelodeonArabia.ae@SD">Nickelodeon HD</channel>
+  <channel site="osn.com" site_id="5670" lang="en" xmltv_id="NickJrArabia.ae@SD">Nick Jr HD</channel>
+  <channel site="osn.com" site_id="5671" lang="en" xmltv_id="NicktoonsArabia.ae@SD">NickToons HD</channel>
   <channel site="osn.com" site_id="302" lang="en" xmltv_id="OSNMoviesAction.ae@SD">OSNtv Movies Action</channel>
   <channel site="osn.com" site_id="9047" lang="en" xmltv_id="SaudiThaqafiyaTV.sa@SD">Al Thaqafeya</channel>
+  <channel site="osn.com" site_id="308" lang="en" xmltv_id="TLCArabia.us@SD">TLC HD</channel>
   <channel site="plex.tv" site_id="6577ab54f8a8e7d24bc86ed3" lang="en" xmltv_id="KNXVTV611.us@HD">KNXV</channel>
   <channel site="pluto.tv" site_id="62cd74e38f6f0d000798cd93" lang="en" xmltv_id="PlutoTVSport.se@SE">Pluto TV Sport</channel>
   <channel site="programtv.onet.pl" site_id="sbn-630" lang="en" xmltv_id="SBNTVInternational.us@SD">SBN</channel>
@@ -805,7 +814,6 @@
   <channel site="tvguide.com" site_id="9200014754" lang="en" xmltv_id="MTV.us@East">MTV</channel>
   <channel site="tvguide.com" site_id="9200016601" lang="en" xmltv_id="HLN.us@SD">HLN</channel>
   <channel site="tvguide.com" site_id="9200018188" lang="en" xmltv_id="WeTV.us@East">WE tv</channel>
-  <channel site="tvguide.com" site_id="9200018475" lang="en" xmltv_id="DisneyChannel.us@East">Disney</channel>
   <channel site="tvguide.com" site_id="9200018514" lang="en" xmltv_id="CBS.us@East">CBS National</channel>
   <channel site="tvguide.com" site_id="9200018644" lang="en" xmltv_id="FXX.us@East">FXX</channel>
   <channel site="tvguide.com" site_id="9200019858" lang="en" xmltv_id="GameShowNetwork.us@East">Game Show Network</channel>
@@ -855,7 +863,6 @@
   <channel site="tvpassport.com" site_id="revolt-tv/11301" lang="en" xmltv_id="Revolt.us@SD">Revolt TV</channel>
   <channel site="tvpassport.com" site_id="tbn--trinity-broadcasting-network--east/1119" lang="en" xmltv_id="TBN.us@East">TBN - Trinity Broadcasting Network - East</channel>
   <channel site="tvpassport.com" site_id="the-nest/14118" lang="en" xmltv_id="TheNest.us@SD">The Nest</channel>
-  <channel site="tvpassport.com" site_id="tsn4/279" lang="en" xmltv_id="TSN4.ca@SD">TSN4</channel>
   <channel site="tvpassport.com" site_id="abc-wfts-tampa-bay-fl-hd/5719" lang="en" xmltv_id="WFTSTV321.us@HD">ABC (WFTS) Tampa Bay, FL HD</channel>
   <channel site="tvpassport.com" site_id="pbs-world/10214" lang="en" xmltv_id="WorldChannel.us@SD">PBS World</channel>
   <channel site="tvpassport.com" site_id="abc-wplg-miami-fl-hd/5722" lang="en" xmltv_id="WPLG101.us@HD">ABC (WPLG) Miami, FL HD</channel>
