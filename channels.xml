@@ -145,6 +145,7 @@
   <channel site="entertainment.ie" site_id="bbc-three" lang="en" xmltv_id="BBCThree.uk@SD">BBC Three</channel>
   <channel site="entertainment.ie" site_id="cbbc" lang="en" xmltv_id="CBBC.uk@SD">CBBC</channel>
   <channel site="entertainment.ie" site_id="channel-4" lang="en" xmltv_id="Channel4.uk@UK">Channel 4</channel>
+  <channel site="entertainment.ie" site_id="dmax" lang="en" xmltv_id="DMAX.uk@UK">DMAX</channel>
   <channel site="entertainment.ie" site_id="great-movies" lang="en" xmltv_id="GREATmovies.uk@UK">Great! Movies</channel>
   <channel site="entertainment.ie" site_id="great-movies-romance" lang="en" xmltv_id="GREATromance.uk@UK">Great! Movies Romance</channel>
   <channel site="entertainment.ie" site_id="rte-jr" lang="en" xmltv_id="RTEjr.ie@SD">RTÉ Jr</channel>
@@ -181,6 +182,7 @@
   <channel site="freeview.co.uk" site_id="64377#30465" lang="en" xmltv_id="TVWarehouse.uk@Plus1">TV Warehouse+1</channel>
   <channel site="freeview.co.uk" site_id="64257#14464" lang="en" xmltv_id="WildEarth.za@SD">WildEarth</channel>
   <channel site="guidatv.sky.it" site_id="DTH#6741" lang="en" xmltv_id="FoxBusinessNetwork.us@SD">Fox Business</channel>
+  <channel site="horizon.tv" site_id="10049" lang="en" xmltv_id="AnimalPlanetEurope.uk@SD">Animal Planet HD</channel>
   <channel site="horizon.tv" site_id="10104" lang="en" xmltv_id="Mezzo.fr@SD">Mezzo</channel>
   <channel site="horizon.tv" site_id="10105" lang="en" xmltv_id="FashionTVEurope.fr@SD">Fashion TV HD</channel>
   <channel site="horizon.tv" site_id="10119" lang="en" xmltv_id="TRTWorld.tr@SD">TRT World HD</channel>
@@ -677,6 +679,7 @@
   <channel site="i.mjh.nz" site_id="SkyGo/epg#sky.504" lang="en" xmltv_id="TVNZDUKE.nz@Plus1">TVNZ DUKE +1</channel>
   <channel site="ionplustv.com" site_id="#" lang="en" xmltv_id="IONPlus.us@East">ION Plus</channel>
   <channel site="ipko.tv" site_id="a-news" lang="en" xmltv_id="ANews.tr@SD">A News</channel>
+  <channel site="m.tv.sms.cz" site_id="Baby+TV" lang="en" xmltv_id="BabyTV.uk@UK">Baby TV</channel>
   <channel site="m.tv.sms.cz" site_id="CCTV4+Europe" lang="en" xmltv_id="CCTV4Europe.cn@SD">CCTV4 Europe</channel>
   <channel site="m.tv.sms.cz" site_id="English+Club+TV" lang="en" xmltv_id="EnglishClubTV.uk@SD">English Club TV</channel>
   <channel site="m.tv.sms.cz" site_id="Eurochannel" lang="en" xmltv_id="Eurochannel.uk@SD">Eurochannel</channel>
@@ -747,7 +750,10 @@
   <channel site="osn.com" site_id="5663" lang="en" xmltv_id="NickelodeonArabia.ae@SD">Nickelodeon HD</channel>
   <channel site="osn.com" site_id="5670" lang="en" xmltv_id="NickJrArabia.ae@SD">Nick Jr HD</channel>
   <channel site="osn.com" site_id="5671" lang="en" xmltv_id="NicktoonsArabia.ae@SD">NickToons HD</channel>
+  <channel site="osn.com" site_id="4501" lang="en" xmltv_id="OSNMezze.ae@SD">OSNtv Mezze</channel>
   <channel site="osn.com" site_id="302" lang="en" xmltv_id="OSNMoviesAction.ae@SD">OSNtv Movies Action</channel>
+  <channel site="osn.com" site_id="4503" lang="en" xmltv_id="OSNMoviesHollywood.ae@SD">OSNtv Movies Hollywood</channel>
+  <channel site="osn.com" site_id="304" lang="en" xmltv_id="OSNShowcase.ae@SD">OSNtv Showcase</channel>
   <channel site="osn.com" site_id="9047" lang="en" xmltv_id="SaudiThaqafiyaTV.sa@SD">Al Thaqafeya</channel>
   <channel site="osn.com" site_id="308" lang="en" xmltv_id="TLCArabia.us@SD">TLC HD</channel>
   <channel site="plex.tv" site_id="6577ab54f8a8e7d24bc86ed3" lang="en" xmltv_id="KNXVTV611.us@HD">KNXV</channel>
