@@ -5,7 +5,6 @@ Afrique54 TV | HTTP 404 | https://video1.getstreamhosting.com:1936/8318/8318/pla
 Alabama Weather Network | HTTP 404 | https://alwxnet-ott-proxy.cloud9streaming.com/alwxnet/live/playlist.m3u8
 AnewZ TV | HTTP 404 | http://svln.li/anewz.m3u8
 ArubaTV + | HTTP 404 | https://rtmpcontrol.com:1936/atvplus/ngrp:atvplus_all/playlist.m3u8
-BBC News North America | HTTP 404 | https://tvsen1.aynaott.com/shn6jGTk/index.m3u8
 BTL TV | HTTP 404 | https://goliveafrica.media:9998/live/638da5440743c/index.m3u8
 Brevard County Government Access TV (Brevard FL) | HTTP 404 | https://cdn3.wowza.com/5/cXdyRHF0Z3kxN0k2/brevardfl/G2111_002/playlist.m3u8
 Burbank Channel | HTTP 404 | https://cdn3.wowza.com/5/djRwZmQvTEJidmZD/burbank/G0240_009/playlist.m3u8
@@ -13,10 +12,10 @@ CBS News Boston | HTTP 410 | https://dai.google.com/linear/hls/pa/event/dHA193vx
 CBS News Chicago | HTTP 410 | https://dai.google.com/linear/hls/pa/event/_xQBtL7ZSEClkNebaXzn8w/stream/355dbf8d-f7c8-48c1-bbdd-ef31a9556b27:DLS/variant/89482eec38cbebea5d44d9d4d9caa0eb/bandwidth/2121266.m3u8
 CBS News Detroit | HTTP 410 | https://dai.google.com/linear/hls/pa/event/xnyAMOsfSV2J1b-A3nROFQ/stream/4ddae584-853c-44d3-991c-8fb7016445d8:ATL/variant/4a67114449d85860f85a221caebb985a/bandwidth/416204.m3u8
 CBS News New York | HTTP 410 | https://dai.google.com/linear/hls/pa/event/jeTDC610T-OSPdiWhcl0Pg/stream/67b84198-17c3-4469-9294-92447e1ef8bf:CHS/variant/8abba06fc58700dc51d38101ab44d8fd/bandwidth/2121077.m3u8
+CLTV 36 | HTTP 404 | https://live.cltv36.tv:5443/LiveApp/streams/cltvlive.m3u8
 CMTv Kenya | HTTP 404 | https://goliveafrica.media:9998/live/64ede813cfe1a/index.m3u8
 CNN | HTTP 404 | https://tvsen6.aynaott.com/cnn/index.m3u8
 CP24 | HTTP 404 | https://tvsen6.aynaott.com/cp24/index.m3u8
-Capuchin TV | HTTP 404 | https://goliveafrica.media:9998/live/64227f58b8413/index.m3u8
 Cartoon Classics | HTTP 404 | https://daiconnect.com/live/hls/tvup/rk-cartoonclassics/578f4b7eb725168349ec0af81b21d388/index.m3u8
 Clergy TV | HTTP 404 | https://goliveafrica.media:9998/live/650452cf2ddb2/index.m3u8
 Distrito Comedia | HTTP 404 | http://45.5.57.58:8000/play/a07n/index.m3u8
@@ -52,7 +51,6 @@ Lindell TV | HTTP 404 | https://rumble.com/live-hls/6v67mu/playlist.m3u8
 Little Guyana TV | HTTP 404 | https://video1.getstreamhosting.com:1936/8122/8122/playlist.m3u8
 Littleton 8 TV (Littleton CO) | HTTP 404 | https://ch8.littletongov.org/live-2/live/live.m3u8
 Living Faith TV | HTTP 404 | https://cdn-unified-hls.streamspot.com/ingest1/0b5c0f18e9/playlist.m3u8?origin=1
-Lixdof TV | HTTP 404 | https://2nbyjq47d53k-hls-live.5centscdn.com/Lixdofmultimedia/f55247a8bae691deb0ae56982af2d6bf.sdp/playlist.m3u8
 Lolwe TV | HTTP 404 | https://goliveafrica.media:9998/live/62580e144eb43/index.m3u8
 Lost Cartoon Treasures | HTTP 404 | https://playout.vidiyo.com/api/v1/streams/5102dc262c0f002feeae12cb460b930e92c05996e6aab9a08d48a72b103759df/playlist/480p.m3u8
 Lotus TV | HTTP 404 | https://play-sh.quklive.com/live/1780907795235397.m3u8
@@ -74,6 +72,7 @@ OAN Plus KPVM-LD | HTTP 404 | https://2-fss-2.streamhoster.com/pl_118/206858-440
 Ogun State TV | HTTP 410 | https://hls-live-media-gc.cdn01.net/mpegts/232076_1278310/gNLf8P8wQsQG5Xo6J_cBuA/1796195571/media_mpegts_0.m3u8
 Overcomers TV | HTTP 404 | https://glorystartv.live/Overcomers/index.m3u8
 Pacific Coast TV HMB Coastside Channel 27 | HTTP 404 | https://livestream.telvue.com/pacificaca1/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
+People Are Awesome | HTTP 404 | https://mumbai-edge.smartplaytv.in/PeopleAreAwesome/index.m3u8
 Pillar TV | HTTP 404 | https://goliveafrica.media:9998/live/627e198474bd1/index.m3u8
 PursuitUP | HTTP 404 | https://a-cdn.klowdtv.com/live2/pursuitup/playlist.m3u8
 Quest TV | HTTP 404 | https://media2.streambrothers.com:19360/8028/8028.m3u8
@@ -98,8 +97,8 @@ The Parliamentary Channel | HTTP 404 | https://zns-edge1.streamcomedia.cloud/abr
 Travel+Adventure HD | HTTP 404 | http://77.232.131.211/TravelAdventureHD/index.m3u8
 UTV | HTTP 404 | https://goliveafrica.media:9998/live/62580d78ac508/index.m3u8
 Urejesho TV Africa | HTTP 404 | https://goliveafrica.media:9998/live/64a26e4dd21a3/index.m3u8
+VTV1 HD | HTTP 404 | https://dethich.pw/vtv1/index.m3u8
 WITN 22 (Wilmington DE) | HTTP 404 | https://witn.cablecast.tv/live-4/live/live.m3u8
 Willow | HTTP 404 | https://tvsen5.aynaott.com/willowhd/index.m3u8
 Willow | HTTP 404 | https://tvsen7.aynaott.com/rEBp38Ax/index.m3u8
 X 102.7 FM | HTTP 404 | https://stream.castr.com/65dee3aad6beacddbd6cd1af/live_21e811c0d60d11eeaa1a471c2c967e4a/index.m3u8
-aurLife HD | HTTP 404 | http://124.109.47.101/hls/stream1.m3u8
