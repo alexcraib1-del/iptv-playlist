@@ -5,13 +5,17 @@ Afrique54 TV | HTTP 404 | https://video1.getstreamhosting.com:1936/8318/8318/pla
 Alabama Weather Network | HTTP 404 | https://alwxnet-ott-proxy.cloud9streaming.com/alwxnet/live/playlist.m3u8
 AnewZ TV | HTTP 404 | http://svln.li/anewz.m3u8
 ArubaTV + | HTTP 404 | https://rtmpcontrol.com:1936/atvplus/ngrp:atvplus_all/playlist.m3u8
+BBC Four | HTTP 404 | https://cdn.stmify.com/bbc/stream/BBC_FOUR/hevc_iptv_mse_v0.mpd
 BTL TV | HTTP 404 | https://goliveafrica.media:9998/live/638da5440743c/index.m3u8
 Brevard County Government Access TV (Brevard FL) | HTTP 404 | https://cdn3.wowza.com/5/cXdyRHF0Z3kxN0k2/brevardfl/G2111_002/playlist.m3u8
 Burbank Channel | HTTP 404 | https://cdn3.wowza.com/5/djRwZmQvTEJidmZD/burbank/G0240_009/playlist.m3u8
+CBBC HD | HTTP 404 | https://cdn.stmify.com/bbc/stream/CBBC/hevc_iptv_mse_v0.mpd
+CBC TV8 | HTTP 404 | https://1740288887.rsc.cdn77.org/1740288887/index.m3u8
 CBS News Boston | HTTP 410 | https://dai.google.com/linear/hls/pa/event/dHA193vxQ_WqZNVoC-W5MA/stream/a5c859d1-7a36-4b61-95cc-11483d47c553:DLS/variant/690e51db471925c66012ed30bccdf901/bandwidth/416086.m3u8
 CBS News Chicago | HTTP 410 | https://dai.google.com/linear/hls/pa/event/_xQBtL7ZSEClkNebaXzn8w/stream/355dbf8d-f7c8-48c1-bbdd-ef31a9556b27:DLS/variant/89482eec38cbebea5d44d9d4d9caa0eb/bandwidth/2121266.m3u8
 CBS News Detroit | HTTP 410 | https://dai.google.com/linear/hls/pa/event/xnyAMOsfSV2J1b-A3nROFQ/stream/4ddae584-853c-44d3-991c-8fb7016445d8:ATL/variant/4a67114449d85860f85a221caebb985a/bandwidth/416204.m3u8
 CBS News New York | HTTP 410 | https://dai.google.com/linear/hls/pa/event/jeTDC610T-OSPdiWhcl0Pg/stream/67b84198-17c3-4469-9294-92447e1ef8bf:CHS/variant/8abba06fc58700dc51d38101ab44d8fd/bandwidth/2121077.m3u8
+CBeebies HD | HTTP 404 | https://cdn.stmify.com/bbc/stream/CBEEBIES/hevc_iptv_mse_v0.mpd
 CLTV 36 | HTTP 404 | https://live.cltv36.tv:5443/LiveApp/streams/cltvlive.m3u8
 CMTv Kenya | HTTP 404 | https://goliveafrica.media:9998/live/64ede813cfe1a/index.m3u8
 CNN | HTTP 404 | https://tvsen6.aynaott.com/cnn/index.m3u8
@@ -45,7 +49,6 @@ Kantipur TV | HTTP 404 | https://ktvhdsg.ekantipur.com:8443/high_quality_8584016
 Kartoon Channel! | HTTP 404 | https://rarelivetv8080.neocities.org/USA_KARTOON_CHANNEL/index.m3u8
 Kass TV | HTTP 404 | https://goliveafrica.media:9998/live/62f643cdca8cf/index.m3u8
 Lakewood Channel 8 (Lakewood CO) | HTTP 404 | https://live8fd.lakewood.org/live-2/live/live.m3u8
-Le Monde en 24h | HTTP 404 | https://stream.berosat.live/hls/monde24h-tv-index/monde24h-tv-index.m3u8
 Lighting Lives Blessing Nations His Light (LLBN) | HTTP 404 | https://brightstar-hislight-pull-secure.akamaized.net/brightstarhislight/stream.m3u8
 Lindell TV | HTTP 404 | https://rumble.com/live-hls/6v67mu/playlist.m3u8
 Little Guyana TV | HTTP 404 | https://video1.getstreamhosting.com:1936/8122/8122/playlist.m3u8
@@ -83,6 +86,9 @@ SGTV (Seminole County FL) | HTTP 404 | https://live.seminolecountyfl.gov/live-2/
 Sayare TV | HTTP 404 | https://goliveafrica.media:9998/live/636dedfa327d7/index.m3u8
 Sheffield Live TV | HTTP 404 | http://tv.sheffieldlive.org/hls/main.m3u8
 Silverbird News 24 | HTTP 404 | https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_029/Stream/playlist.m3u8
+Sky Sports F1 | HTTP 404 | https://cdn.stmify.com/out/v1/SKY_SPORTS_F1/index.m3u8
+Sky Sports NFL | HTTP 404 | https://cdn.stmify.com/out/v1/SKY_SPORTS_ACTION/index.m3u8
+Sky Sports News | HTTP 404 | https://cdn.stmify.com/out/v1/SKY_SPORTS_PREMIER_LEAGUE/index.m3u8
 Stockton GovTV (Stockton CA) | HTTP 404 | https://cdn3.wowza.com/5/dk84U1p2UUdoMGxT/stockton/G0044_008/playlist.m3u8
 TBN | HTTP 404 | https://livecdn.use1-0004.jwplive.com/live/sites/Yal8cmyO/media/fCGf6ROk/live.isml/.m3u8
 TBN Inspire | HTTP 404 | https://livecdn.use1-0004.jwplive.com/live/sites/Yal8cmyO/media/yfFI83Xz/live.isml/.m3u8
