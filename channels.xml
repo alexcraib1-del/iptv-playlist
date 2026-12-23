@@ -13,6 +13,7 @@
   <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_DD_SHILLONG" lang="en" xmltv_id="DDMeghalaya.in@SD">DD Meghalaya</channel>
   <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_DD_SPORTS_HD" lang="en" xmltv_id="DDSports.in@HD">DD Sports HD</channel>
   <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_DD_URDU" lang="en" xmltv_id="DDUrdu.in@SD">DD Urdu</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_DISCOVERY_CHANNEL" lang="en" xmltv_id="DiscoveryChannel.in@SD">Discovery Channel</channel>
   <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_DISCOVERY_SCIENCE" lang="en" xmltv_id="DiscoveryScience.in@SD">Discovery Science</channel>
   <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_DISNEY_INTERNATIONAL_HD" lang="en" xmltv_id="DisneyInternationalHD.in@SD">Disney International HD</channel>
   <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_ET_NOW" lang="en" xmltv_id="ETNow.in@SD">ET NOW</channel>
@@ -42,8 +43,6 @@
   <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_TRAVELXP" lang="en" xmltv_id="Travelxp.in@HD">Travelxp</channel>
   <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_WION" lang="en" xmltv_id="WION.in@SD">WION</channel>
   <channel site="aljazeera.com" site_id="aje#" lang="en" xmltv_id="AlJazeera.qa@English">Al Jazeera English</channel>
-  <channel site="arirang.com" site_id="CH_K" lang="en" xmltv_id="ArirangTV.kr@SD">KOREA</channel>
-  <channel site="arirang.com" site_id="CH_Z" lang="en" xmltv_id="ArirangUN.kr@SD">UN</channel>
   <channel site="bein.com" site_id="entertainment#22" lang="en" xmltv_id="BloombergTV.us@MiddleEast">22</channel>
   <channel site="bein.com" site_id="entertainment#28" lang="en" xmltv_id="DiscoveryChannelMiddleEastAfrica.us@SD">28</channel>
   <channel site="bein.com" site_id="entertainment#27" lang="en" xmltv_id="EuronewsEnglish.fr@SD">27</channel>
@@ -180,7 +179,6 @@
   <channel site="freeview.co.uk" site_id="64257#27360" lang="en" xmltv_id="GBNews.uk@SD">GB News</channel>
   <channel site="freeview.co.uk" site_id="64257#27840" lang="en" xmltv_id="HobbyMaker.uk@SD">HobbyMaker</channel>
   <channel site="freeview.co.uk" site_id="64304#8257" lang="en" xmltv_id="ITV1.uk@Anglia">ITV1</channel>
-  <channel site="freeview.co.uk" site_id="64257#16200" lang="en" xmltv_id="KetchupTV.us@SD">Ketchup TV</channel>
   <channel site="freeview.co.uk" site_id="64275#32839" lang="en" xmltv_id="LatestTV.uk@SD">Latest TV</channel>
   <channel site="freeview.co.uk" site_id="64257#27968" lang="en" xmltv_id="PBSAmerica.uk@SD">PBS America</channel>
   <channel site="freeview.co.uk" site_id="64257#16272" lang="en" xmltv_id="Pop.uk@SD">POP</channel>
@@ -200,7 +198,6 @@
   <channel site="guidatv.sky.it" site_id="DTH#6741" lang="en" xmltv_id="FoxBusinessNetwork.us@SD">Fox Business</channel>
   <channel site="horizon.tv" site_id="10049" lang="en" xmltv_id="AnimalPlanetEurope.uk@SD">Animal Planet HD</channel>
   <channel site="horizon.tv" site_id="10104" lang="en" xmltv_id="Mezzo.fr@SD">Mezzo</channel>
-  <channel site="horizon.tv" site_id="10105" lang="en" xmltv_id="FashionTVEurope.fr@SD">Fashion TV HD</channel>
   <channel site="horizon.tv" site_id="10119" lang="en" xmltv_id="TRTWorld.tr@SD">TRT World HD</channel>
   <channel site="horizon.tv" site_id="10128" lang="en" xmltv_id="FightBox.nl@SD">Fightbox HD</channel>
   <channel site="horizon.tv" site_id="10130" lang="en" xmltv_id="FastFunBox.nl@SD">Fast &amp; FunBox HD</channel>
@@ -287,7 +284,6 @@
   <channel site="i.mjh.nz" site_id="Plex/ca#647f8d22a2fc3fadb4721685-635847d0d3a668f1cafc1f9d" lang="en" xmltv_id="DontTellTheBride.uk@SD">Don't Tell The Bride</channel>
   <channel site="i.mjh.nz" site_id="Plex/ca#647f8d22a2fc3fadb4721685-67291bde7f55143b23b66c4f" lang="en" xmltv_id="DuckDynasty.us@UK">Duck Dynasty</channel>
   <channel site="i.mjh.nz" site_id="Plex/us#5e20b730f2f8d5003d739db7-6533de63bd43e1c8b1865152" lang="en" xmltv_id="EbonyTVbyLionsgate.us@SD">Ebony TV by Lionsgate</channel>
-  <channel site="i.mjh.nz" site_id="Plex/us#5e20b730f2f8d5003d739db7-645e328e3ea1d2d705ef8ab2" lang="en" xmltv_id="EKeepingUp.us@SD">E! Keeping Up</channel>
   <channel site="i.mjh.nz" site_id="Plex/us#5e20b730f2f8d5003d739db7-5f170d61b898490041b49360" lang="en" xmltv_id="ElectricNow.us@SD">Electric Now</channel>
   <channel site="i.mjh.nz" site_id="Plex/us#5e20b730f2f8d5003d739db7-6578bb741a12778a8550d158" lang="en" xmltv_id="EntertainmentTonight.us@SD">Entertainment Tonight</channel>
   <channel site="i.mjh.nz" site_id="Plex/us#5e20b730f2f8d5003d739db7-6896595a58a6658b3d6a501a" lang="en" xmltv_id="F1Channel.ie@US">F1 Channel</channel>
@@ -713,7 +709,6 @@
   <channel site="melita.com" site_id="9b2ff2da-b9d9-4ef7-be19-c16f7b6981f3" lang="en" xmltv_id="Eurosport1.fr@France">Eurosport HD</channel>
   <channel site="melita.com" site_id="214cf4b1-2b21-4da7-90d1-a5bf2f288d7b" lang="en" xmltv_id="InvestigationDiscoveryEurope.us@SD">ID HD</channel>
   <channel site="melita.com" site_id="3e2db904-efad-4904-ab64-7d1ddabb251f" lang="en" xmltv_id="DisneyChannelEMEA.uk@SD">Disney Channel</channel>
-  <channel site="melita.com" site_id="024900dd-988d-4875-b86d-b1615556dfe4" lang="en" xmltv_id="GODTV.uk@SD">GOD TV</channel>
   <channel site="melita.com" site_id="90866e92-bb52-4842-b00d-ae2bad9dfec6" lang="en" xmltv_id="SmashTV.mt@SD">Smash TV</channel>
   <channel site="melita.com" site_id="aeb3011d-9106-4621-b5e8-693dec45f33e" lang="en" xmltv_id="ducktv.sk@SD">Duck TV</channel>
   <channel site="melita.com" site_id="ddd38bf4-0324-4a46-9174-b7023c632c60" lang="en" xmltv_id="Eurosport2.fr@France">Eurosport 2</channel>
@@ -819,7 +814,6 @@
   <channel site="tataplay.com" site_id="1487" lang="en" xmltv_id="NewsXWorld.in@HD">NewsX World</channel>
   <channel site="tataplay.com" site_id="1290" lang="en" xmltv_id="TVRIWorld.id@SD">TVRI World</channel>
   <channel site="tcm.com" site_id="tcm" lang="en" xmltv_id="TCM.us@East">TCM</channel>
-  <channel site="teliatv.ee" site_id="en#1301" lang="en" xmltv_id="NicktoonsScandinavia.nl@SD">nicktoons</channel>
   <channel site="toonamiaftermath.com" site_id="Toonami Aftermath EST" lang="en" xmltv_id="ToonamiAftermath.us@East">Toonami Aftermath East</channel>
   <channel site="tv.blue.ch" site_id="366" lang="en" xmltv_id="RTRPlaneta.ru@Europe">RTR Planeta</channel>
   <channel site="tv24.se" site_id="horse-country" lang="en" xmltv_id="HorseCountryTV.uk@SD">Horse &amp; Country</channel>
@@ -951,7 +945,6 @@
   <channel site="tvtv.us" site_id="101364" lang="en" xmltv_id="PBSKidsEasternCentral.us@SD">PBS Kids East (National Feed)</channel>
   <channel site="tvtv.us" site_id="102978" lang="en" xmltv_id="CineSony.us@SD">Cine Sony</channel>
   <channel site="tvtv.us" site_id="108970" lang="en" xmltv_id="VSiN.us@SD">VSiN</channel>
-  <channel site="tvtv.us" site_id="110479" lang="en" xmltv_id="Docurama.us@SD">Docurama</channel>
   <channel site="tvtv.us" site_id="111132" lang="en" xmltv_id="ShoutFactoryTV.us@SD">Shout Factory TV</channel>
   <channel site="tvtv.us" site_id="113781" lang="en" xmltv_id="MysteryScienceTheater3000.us@SD">Mystery Science Theater 3000</channel>
   <channel site="vantagetv.ee" site_id="vmusic" lang="en" xmltv_id="VantageMusic.ee@HD">Vantage Music</channel>
@@ -987,7 +980,6 @@
   <channel site="watchyour.tv" site_id="829" lang="en" xmltv_id="TVSComedyNetwork.us@SD">TVS Comedy</channel>
   <channel site="watchyour.tv" site_id="830" lang="en" xmltv_id="TVSQuizShowNetwork.us@SD">TVS Quiz Show Network</channel>
   <channel site="watchyour.tv" site_id="837" lang="en" xmltv_id="TVSPinballNetwork.us@SD">TVS Pinball Network</channel>
-  <channel site="watchyour.tv" site_id="842" lang="en" xmltv_id="TVSFilmNoirNetwork.us@SD">TVS Film Noir Network</channel>
   <channel site="watchyour.tv" site_id="843" lang="en" xmltv_id="TVSCipherNetwork.us@SD">TVS Cipher Network</channel>
   <channel site="xumo.tv" site_id="300#99951545" lang="en" xmltv_id="SpaceLivepoweredbysen.uk@SD">Space Live Powered by Sen</channel>
   <channel site="xumo.tv" site_id="350#99991742" lang="en" xmltv_id="StingrayEverything80s.ca@SD">Stingray Remember the 80s</channel>
