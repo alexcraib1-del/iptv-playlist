@@ -15,6 +15,7 @@ Distrito Comedia | HTTP 404 | http://45.5.57.58:8000/play/a07n/index.m3u8
 EBN TV | HTTP 404 | https://goliveafrica.media:9998/live/65d8475d1e6cb/index.m3u8
 Elevate TV | HTTP 404 | https://goliveafrica.media:9998/live/64a98a7eac12a/index.m3u8
 Escambia County TV ECTV (Escambia County FL) | HTTP 404 | https://cpcdn.azureedge.net/ESCAMBIACOFLLIVE1/ESCAMBIACOFLLIVE1/playlist.m3u8
+FORT TV | HTTP 404 | https://fort.co-works.org/memfs/87017643-274a-4bc0-a786-7767a0d159c2.m3u8
 Fox Business Network | HTTP 404 | https://tvsen6.aynaott.com/foxbusiness/index.m3u8
 GBS TV | HTTP 404 | https://goliveafrica.media:9998/live/647460ac1ddd6/index.m3u8
 GMTV | HTTP 404 | https://livechannel.mdc.akamaized.net/stitch/livechannel/1341/master1400000.m3u8;session=live_stream_1341
@@ -36,6 +37,7 @@ Kartoon Channel! | HTTP 404 | https://rarelivetv8080.neocities.org/USA_KARTOON_C
 Kass TV | HTTP 404 | https://goliveafrica.media:9998/live/62f643cdca8cf/index.m3u8
 Lakewood Channel 8 (Lakewood CO) | HTTP 404 | https://live8fd.lakewood.org/live-2/live/live.m3u8
 Le Monde en 24h | HTTP 404 | https://stream.berosat.live/hls/monde24h-tv-index/monde24h-tv-index.m3u8
+Lex TV | HTTP 404 | https://cdn3.wowza.com/5/M0lyamVmM2JWcjhQ/lfucg/G0264_005/playlist.m3u8
 Lighting Lives Blessing Nations His Light (LLBN) | HTTP 404 | https://brightstar-hislight-pull-secure.akamaized.net/brightstarhislight/stream.m3u8
 Lindell TV | HTTP 404 | https://rumble.com/live-hls/6v67mu/playlist.m3u8
 Little Guyana TV | HTTP 404 | https://video1.getstreamhosting.com:1936/8122/8122/playlist.m3u8
@@ -46,12 +48,14 @@ Lost Cartoon Treasures | HTTP 404 | https://playout.vidiyo.com/api/v1/streams/51
 Lotus TV | HTTP 404 | https://play-sh.quklive.com/live/1780907795235397.m3u8
 Lucas & Friends | HTTP 404 | https://app.viloud.tv/hls/channel/01e3b17a3605b7c0389411ae3d5dfd6e.m3u8
 M Entertainment Channel | HTTP 404 | https://mmtvs.exliatycl.online/mchannel/stream.m3u8
+MISA TV English | HTTP 404 | https://vidh.youniverse.name:5050/MSTV/english/chunklist_w1133422319.m3u8
 MOF TV | HTTP 404 | https://goliveafrica.media:9998/live/6425a6efa15c8/index.m3u8
 MS NOW | HTTP 404 | https://tvsen6.aynaott.com/msnbc/index.m3u8
 Marquee Sports Network | HTTP 404 | https://tvsen6.aynaott.com/MarqueeSportsNetwork/index.m3u8
 Mashariki TV | HTTP 404 | https://goliveafrica.media:9998/live/634adc0806f2b/index.m3u8
 Mirror Now | HTTP 404 | https://pubads.g.doubleclick.net/ssai/event/DXkHhH2QSnma-HnE3QJqlA/master.m3u8
 Motorvision TV | HTTP 404 | https://jmp2.uk/plu-60e5ea9a9bb4200008376f76.m3u8
+Movies Now HD | HTTP 404 | http://27.124.71.27/Movies_Now/index.m3u8
 NBC 1 | HTTP 404 | https://hls2.nbcplus.na/hls/high_nbc1.m3u8
 NHL AntenaPlay | HTTP 404 | https://stream1.antenaplay.ro/promo/nhl-19-2012/chunklist.m3u8
 NTA International | HTTP 404 | https://api.visionip.tv/live/ASHTTP/visiontvuk-entertainment-ntai-hsslive-25f-4x3-MB/playlist.m3u8
@@ -68,6 +72,7 @@ Red Bull TV SD | HTTP 404 | https://rbmn-live.akamaized.net/hls/live/590964/BoRB
 Rocky Hill Government Access Channel 16 | HTTP 404 | https://securestream9.champds.com/LIVE/RockyHillCTLIVE/RockyHillCTLIVE.m3u8
 SGTV (Seminole County FL) | HTTP 404 | https://live.seminolecountyfl.gov/live-2/live/stream-1/live.m3u8
 Silverbird News 24 | HTTP 404 | https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_029/Stream/playlist.m3u8
+Swerve Combat | HTTP 404 | https://linear-253.frequency.stream/dist/stirr/253/hls/master/playlist.m3u8
 TBN | HTTP 404 | https://livecdn.use1-0004.jwplive.com/live/sites/Yal8cmyO/media/fCGf6ROk/live.isml/.m3u8
 TBN Inspire | HTTP 404 | https://livecdn.use1-0004.jwplive.com/live/sites/Yal8cmyO/media/yfFI83Xz/live.isml/.m3u8
 TCT | HTTP 404 | https://cdn.jwplayer.com/live/broadcast/frRD2nUK.m3u8
@@ -79,6 +84,7 @@ Talkin Live Classics TV | HTTP 404 | https://2-fss-1.streamhoster.com/pl_122/206
 Tanzania Safari Channel | HTTP 404 | https://stream-134630.castr.net/5fe35eae8c53540cab83659a/live_12bb7dc0590211f1951119e8afeb4224/index.m3u8
 Tanzania Safari Channel | HTTP 404 | https://stream-134630.castr.net/5fe35eae8c53540cab83659a/live_31dabe40323511f08b8efff0016f3b67/index.m3u8
 The Parliamentary Channel | HTTP 404 | https://zns-edge1.streamcomedia.cloud/abr_parliamentarychannel/abr-parliament_streams/playlist.m3u8
+Toon Time | HTTP 404 | https://playout.vidiyo.com/api/v1/streams/m9a4ueygv2dtetpxmjicauwey8mn3e0c/playlist/1080p.m3u8
 Travel+Adventure HD | HTTP 404 | http://77.232.131.211/TravelAdventureHD/index.m3u8
 UTV | HTTP 404 | https://goliveafrica.media:9998/live/62580d78ac508/index.m3u8
 Urejesho TV Africa | HTTP 404 | https://goliveafrica.media:9998/live/64a26e4dd21a3/index.m3u8
@@ -87,4 +93,3 @@ WITN 22 (Wilmington DE) | HTTP 404 | https://witn.cablecast.tv/live-4/live/live.
 Willow | HTTP 404 | https://tvsen5.aynaott.com/willowhd/index.m3u8
 Willow | HTTP 404 | https://tvsen7.aynaott.com/rEBp38Ax/index.m3u8
 X 102.7 FM | HTTP 404 | https://stream.castr.com/65dee3aad6beacddbd6cd1af/live_21e811c0d60d11eeaa1a471c2c967e4a/index.m3u8
-aurLife HD | HTTP 404 | http://124.109.47.101/hls/stream1.m3u8
