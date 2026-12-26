@@ -52,6 +52,12 @@
   <channel site="bein.com" site_id="entertainment#16" lang="en" xmltv_id="StarWorldMiddleEast.ae@SD">16</channel>
   <channel site="beinsports.com" site_id="1ACADCF1-DFAC-480B-872C-53D51FE1B45D" lang="en" xmltv_id="beINSPORTSXTRA.us@SD">beIN SPORTS XTRA</channel>
   <channel site="beinsports.com" site_id="C244C48D-3B54-406A-94C9-D63B16318267" lang="en" xmltv_id="beINSportsUSA.us@SD">beIN SPORTS</channel>
+  <channel site="botflix.tv" site_id="BotflixTV.us@HD" lang="en" xmltv_id="BotflixTV.us@HD">Botflix TV</channel>
+  <channel site="botflix.tv" site_id="BotflixRadioo.us@HD" lang="en" xmltv_id="BotflixRadioo.us@HD">Botflix Radioo</channel>
+  <channel site="botflix.tv" site_id="VH010RobotMusicTelevision.us@HD" lang="en" xmltv_id="VH010RobotMusicTelevision.us@HD">VH010 Robot Music Television</channel>
+  <channel site="botflix.tv" site_id="PleasantProgrammingTheRobotMeditationChannel.us@HD" lang="en" xmltv_id="PleasantProgrammingTheRobotMeditationChannel.us@HD">Pleasant Programming - The Robot Meditation Channel</channel>
+  <channel site="botflix.tv" site_id="BotflixKids.us@HD" lang="en" xmltv_id="BotflixKids.us@HD">Botflix Kids</channel>
+  <channel site="botflix.tv" site_id="BotflixNewsNetwork.us@HD" lang="en" xmltv_id="BotflixNewsNetwork.us@HD">Botflix News Network</channel>
   <channel site="canalplus.com" site_id="#654" lang="en" xmltv_id="NHKWorldJapan.jp@SD">NHK WORLD-JAPAN</channel>
   <channel site="cgates.lt" site_id="docubox-hd" lang="en" xmltv_id="DocuBox.nl@SD">DocuBox</channel>
   <channel site="cgates.lt" site_id="kidzone-tv" lang="en" xmltv_id="KidZoneMax.ee@SD">Kidzone Max</channel>
@@ -818,7 +824,6 @@
   <channel site="tataplay.com" site_id="1290" lang="en" xmltv_id="TVRIWorld.id@SD">TVRI World</channel>
   <channel site="tcm.com" site_id="tcm" lang="en" xmltv_id="TCM.us@East">TCM</channel>
   <channel site="teliatv.ee" site_id="en#55" lang="en" xmltv_id="CartoonNetworkCEE.uk@Russia">Cartoon Network</channel>
-  <channel site="teliatv.ee" site_id="en#1301" lang="en" xmltv_id="NicktoonsScandinavia.nl@SD">nicktoons</channel>
   <channel site="toonamiaftermath.com" site_id="Toonami Aftermath EST" lang="en" xmltv_id="ToonamiAftermath.us@East">Toonami Aftermath East</channel>
   <channel site="tv.blue.ch" site_id="366" lang="en" xmltv_id="RTRPlaneta.ru@Europe">RTR Planeta</channel>
   <channel site="tv24.se" site_id="horse-country" lang="en" xmltv_id="HorseCountryTV.uk@SD">Horse &amp; Country</channel>
