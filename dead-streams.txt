@@ -1,13 +1,14 @@
 ABC (WPLG-DT1) Miami FL | HTTP 404 | https://pubads.g.doubleclick.net/ssai/event/tQD6w9OJQVOobcyV3Dammw/master.m3u8
 AXS TV | HTTP 404 | https://tvsen3.aynaott.com/P2fJzfsg/index.m3u8
 Afrique54 TV | HTTP 404 | https://video1.getstreamhosting.com:1936/8318/8318/playlist.m3u8
+Amazing Discoveries TV | HTTP 404 | https://rpn.bozztv.com/gfaith/gfaith-amazing/index.m3u8
+Amazing Discoveries TV | HTTP 404 | https://uni01rtmp.tulix.tv/amazingdtv/amazingdtv/playlist.m3u8
 AnewZ TV | HTTP 404 | http://svln.li/anewz.m3u8
 ArubaTV + | HTTP 404 | https://rtmpcontrol.com:1936/atvplus/ngrp:atvplus_all/playlist.m3u8
 Brevard County Government Access TV (Brevard FL) | HTTP 404 | https://cdn3.wowza.com/5/cXdyRHF0Z3kxN0k2/brevardfl/G2111_002/playlist.m3u8
 Burbank Channel | HTTP 404 | https://cdn3.wowza.com/5/djRwZmQvTEJidmZD/burbank/G0240_009/playlist.m3u8
 CNN | HTTP 404 | https://tvsen6.aynaott.com/cnn/index.m3u8
 CP24 | HTTP 404 | https://tvsen6.aynaott.com/cp24/index.m3u8
-Da Vinci Asia Vietnam | HTTP 404 | https://vmttv.dpdns.org/tv360?id=davinci-hd
 Distrito Comedia | HTTP 404 | http://45.5.57.58:8000/play/a07n/index.m3u8
 Escambia County TV ECTV (Escambia County FL) | HTTP 404 | https://cpcdn.azureedge.net/ESCAMBIACOFLLIVE1/ESCAMBIACOFLLIVE1/playlist.m3u8
 Fox Business Network | HTTP 404 | https://tvsen6.aynaott.com/foxbusiness/index.m3u8
@@ -18,13 +19,11 @@ Galaxy TV | HTTP 404 | https://stream.castr.com/6463248048d6cd3e143655b2/live_43
 Giggle Mug | HTTP 404 | https://tvsen3.aynaott.com/uYpFg3RV/index.m3u8
 Golf Channel | HTTP 404 | https://tvsen6.aynaott.com/golfchannel/index.m3u8
 Great Commission TV | HTTP 404 | https://stream-server9-jupiter.muxlive.com/hls/gctvghana/index.m3u8
-Hala London | HTTP 404 | https://halalondon-live.ercdn.net/halalondon/halalondon.m3u8
 Hype Visual Radio | HTTP 404 | https://streammix.alsolnet.com/hyperadio/live/playlist.m3u8
 India Today | HTTP 404 | https://d1rc86nwwc9fag.cloudfront.net/vglive-sk-293160/master.m3u8
 KSTV Uganda | HTTP 404 | https://live.esteem.africa/kstv/hls/0/stream.m3u8
 Kartoon Channel! | HTTP 404 | https://rarelivetv8080.neocities.org/USA_KARTOON_CHANNEL/index.m3u8
 Lakewood Channel 8 (Lakewood CO) | HTTP 404 | https://live8fd.lakewood.org/live-2/live/live.m3u8
-Le Monde en 24h | HTTP 404 | https://stream.berosat.live/hls/monde24h-tv-index/monde24h-tv-index.m3u8
 Lex TV | HTTP 404 | https://cdn3.wowza.com/5/M0lyamVmM2JWcjhQ/lfucg/G0264_005/playlist.m3u8
 Lighting Lives Blessing Nations His Light (LLBN) | HTTP 404 | https://brightstar-hislight-pull-secure.akamaized.net/brightstarhislight/stream.m3u8
 Lindell TV | HTTP 404 | https://rumble.com/live-hls/6v67mu/playlist.m3u8
@@ -37,6 +36,7 @@ Lucas & Friends | HTTP 404 | https://app.viloud.tv/hls/channel/01e3b17a3605b7c03
 M Entertainment Channel | HTTP 404 | https://mmtvs.exliatycl.online/mchannel/stream.m3u8
 MS NOW | HTTP 404 | https://tvsen6.aynaott.com/msnbc/index.m3u8
 Marquee Sports Network | HTTP 404 | https://tvsen6.aynaott.com/MarqueeSportsNetwork/index.m3u8
+Mindanow Network | HTTP 404 | https://cdn.vegasplus.us/vegas/mmn01/playlist.m3u8
 Mirror Now | HTTP 404 | https://pubads.g.doubleclick.net/ssai/event/DXkHhH2QSnma-HnE3QJqlA/master.m3u8
 Motorvision TV | HTTP 404 | https://jmp2.uk/plu-60e5ea9a9bb4200008376f76.m3u8
 Movies Now HD | HTTP 404 | http://27.124.71.27/Movies_Now/index.m3u8
@@ -66,8 +66,10 @@ Tanzania Safari Channel | HTTP 404 | https://stream-134630.castr.net/5fe35eae8c5
 The Parliamentary Channel | HTTP 404 | https://zns-edge1.streamcomedia.cloud/abr_parliamentarychannel/abr-parliament_streams/playlist.m3u8
 Toon Time | HTTP 404 | https://playout.vidiyo.com/api/v1/streams/m9a4ueygv2dtetpxmjicauwey8mn3e0c/playlist/1080p.m3u8
 Travel+Adventure HD | HTTP 404 | http://77.232.131.211/TravelAdventureHD/index.m3u8
+Videoland Sports | HTTP 404 | http://70.39.201.210/gatt?id=gat%3A%3Avideoland-sport
 WIMN-TV | HTTP 404 | https://video2.getstreamhosting.com:1936/8040/8040/playlist.m3u8
 WITN 22 (Wilmington DE) | HTTP 404 | https://witn.cablecast.tv/live-4/live/live.m3u8
 Willow | HTTP 404 | https://tvsen5.aynaott.com/willowhd/index.m3u8
 Willow | HTTP 404 | https://tvsen7.aynaott.com/rEBp38Ax/index.m3u8
 X 102.7 FM | HTTP 404 | https://stream.castr.com/65dee3aad6beacddbd6cd1af/live_21e811c0d60d11eeaa1a471c2c967e4a/index.m3u8
+aurLife HD | HTTP 404 | http://124.109.47.101/hls/stream1.m3u8

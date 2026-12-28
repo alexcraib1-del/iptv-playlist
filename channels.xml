@@ -1,6 +1,7 @@
 <?xml version='1.0' encoding='utf-8'?>
 <channels>
   <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_ABP_NEWS" lang="en" xmltv_id="ABPNews.in@SD">ABP News</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_ANIMAL_PLANET" lang="en" xmltv_id="AnimalPlanet.in@SD">Animal Planet</channel>
   <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_BBC_NEWS" lang="en" xmltv_id="BBCNews.uk@SouthAsia">BBC News</channel>
   <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_BHARAT_EXPRESS" lang="en" xmltv_id="BharatExpress.in@SD">Bharat Express</channel>
   <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_CBEEBIES" lang="en" xmltv_id="CBeebies.uk@SD">CBeebies</channel>
@@ -14,7 +15,9 @@
   <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_DD_SPORTS_HD" lang="en" xmltv_id="DDSports.in@HD">DD Sports HD</channel>
   <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_DD_URDU" lang="en" xmltv_id="DDUrdu.in@SD">DD Urdu</channel>
   <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_DISCOVERY_CHANNEL" lang="en" xmltv_id="DiscoveryChannel.in@SD">Discovery Channel</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_DISCOVERY_KIDS" lang="en" xmltv_id="DiscoveryKids.in@SD">Discovery Kids</channel>
   <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_DISCOVERY_SCIENCE" lang="en" xmltv_id="DiscoveryScience.in@SD">Discovery Science</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_DISCOVERY_TURBO" lang="en" xmltv_id="DiscoveryTurbo.in@SD">Discovery Turbo</channel>
   <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_DISNEY_INTERNATIONAL_HD" lang="en" xmltv_id="DisneyInternationalHD.in@SD">Disney International HD</channel>
   <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_ET_NOW" lang="en" xmltv_id="ETNow.in@SD">ET NOW</channel>
   <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_ET_NOW_SWADESH" lang="en" xmltv_id="ETNowSwadesh.in@SD">ET SWADESH</channel>
@@ -24,6 +27,7 @@
   <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_HORNBILL" lang="en" xmltv_id="HornbillTV.in@SD">HORNBILL</channel>
   <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_INDIA_AHEAD" lang="en" xmltv_id="IndiaAhead.in@SD">INDIA AHEAD</channel>
   <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_INDIA_TODAY" lang="en" xmltv_id="IndiaToday.in@SD">India Today</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_INVESTIGATION_DISCOVERY" lang="en" xmltv_id="InvestigationDiscovery.in@SD">Investigation Discovery</channel>
   <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_MIRROR_NOW" lang="en" xmltv_id="MirrorNow.in@SD">MIRROR NOW</channel>
   <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_MTV" lang="en" xmltv_id="MTV.in@SD">MTV</channel>
   <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_NDTV_24X7" lang="en" xmltv_id="NDTV24x7.in@SD">NDTV 24x7</channel>
@@ -47,11 +51,8 @@
   <channel site="bein.com" site_id="entertainment#22" lang="en" xmltv_id="BloombergTV.us@MiddleEast">22</channel>
   <channel site="bein.com" site_id="entertainment#28" lang="en" xmltv_id="DiscoveryChannelMiddleEastAfrica.us@SD">28</channel>
   <channel site="bein.com" site_id="entertainment#27" lang="en" xmltv_id="EuronewsEnglish.fr@SD">27</channel>
-  <channel site="bein.com" site_id="entertainment#14" lang="en" xmltv_id="FoodNetworkEMEA.us@SD">14</channel>
-  <channel site="bein.com" site_id="entertainment#15" lang="en" xmltv_id="HGTVArabia.us@SD">15</channel>
   <channel site="bein.com" site_id="entertainment#16" lang="en" xmltv_id="StarWorldMiddleEast.ae@SD">16</channel>
   <channel site="beinsports.com" site_id="1ACADCF1-DFAC-480B-872C-53D51FE1B45D" lang="en" xmltv_id="beINSPORTSXTRA.us@SD">beIN SPORTS XTRA</channel>
-  <channel site="beinsports.com" site_id="C244C48D-3B54-406A-94C9-D63B16318267" lang="en" xmltv_id="beINSportsUSA.us@SD">beIN SPORTS</channel>
   <channel site="botflix.tv" site_id="BotflixTV.us@HD" lang="en" xmltv_id="BotflixTV.us@HD">Botflix TV</channel>
   <channel site="botflix.tv" site_id="BotflixRadioo.us@HD" lang="en" xmltv_id="BotflixRadioo.us@HD">Botflix Radioo</channel>
   <channel site="botflix.tv" site_id="VH010RobotMusicTelevision.us@HD" lang="en" xmltv_id="VH010RobotMusicTelevision.us@HD">VH010 Robot Music Television</channel>
@@ -64,7 +65,6 @@
   <channel site="chaines-tv.orange.fr" site_id="51" lang="en" xmltv_id="CNBCEurope.uk@SD">CNBC</channel>
   <channel site="chaines-tv.orange.fr" site_id="531" lang="en" xmltv_id="LuxeTV.lu@SD">LUXE TV</channel>
   <channel site="clickthecity.com" site_id="30" lang="en" xmltv_id="CinemaxAsia.sg@SD">Cinemax</channel>
-  <channel site="clickthecity.com" site_id="82" lang="en" xmltv_id="CinemaOneGlobal.ph@SD">Cinema One</channel>
   <channel site="clickthecity.com" site_id="168" lang="en" xmltv_id="AnimaxAsia.sg@Philippines">Animax</channel>
   <channel site="content.astro.com.my" site_id="91" lang="en" xmltv_id="AsianFoodNetwork.sg@SD">Asian Food Network HD</channel>
   <channel site="content.astro.com.my" site_id="143" lang="en" xmltv_id="HBOAsia.sg@Vietnam">HBO HD</channel>
@@ -135,7 +135,6 @@
   <channel site="dstv.com" site_id="nga#332" lang="en" xmltv_id="TraceGospel.fr@SD">Trace Gospel</channel>
   <channel site="dstv.com" site_id="nga#333" lang="en" xmltv_id="TraceJama.fr@SD">Trace Jama</channel>
   <channel site="dstv.com" site_id="nga#348" lang="en" xmltv_id="EWTN.us@AfricaAsia">Eternal Word Television Network</channel>
-  <channel site="dstv.com" site_id="zaf#179" lang="en" xmltv_id="TravelChannelEMEA.uk@SD">Travel Channel</channel>
   <channel site="dstv.com" site_id="zaf#191" lang="en" xmltv_id="SABC1.za@SD">SABC 1 HD</channel>
   <channel site="dstv.com" site_id="zaf#192" lang="en" xmltv_id="SABC2.za@SD">SABC 2 HD</channel>
   <channel site="dstv.com" site_id="zaf#193" lang="en" xmltv_id="SABC3.za@SD">SABC 3 HD</channel>
@@ -149,7 +148,6 @@
   <channel site="dtv8.net" site_id="#" lang="en" xmltv_id="DTV8.gy@SD">DTV-8</channel>
   <channel site="elcinema.com" site_id="1128" lang="en" xmltv_id="MBC2.ae@SD">MBC 2</channel>
   <channel site="elcinema.com" site_id="1130" lang="en" xmltv_id="MBCAction.ae@SD">MBC Action</channel>
-  <channel site="elcinema.com" site_id="1275" lang="en" xmltv_id="NationalGeographicMiddleEast.uk@SD">National Geogra...</channel>
   <channel site="elcinema.com" site_id="1385" lang="en" xmltv_id="DijlahTV.iq@SD">Dijlah TV</channel>
   <channel site="entertainment.ie" site_id="animal-planet" lang="en" xmltv_id="AnimalPlanet.uk@SD">Animal Planet</channel>
   <channel site="entertainment.ie" site_id="bbc-four" lang="en" xmltv_id="BBCFour.uk@UK">BBC Four</channel>
@@ -169,10 +167,9 @@
   <channel site="entertainment.ie" site_id="itv4" lang="en" xmltv_id="ITV4.uk@SD">ITV4</channel>
   <channel site="entertainment.ie" site_id="mtv" lang="en" xmltv_id="MTV.uk@SD">MTV</channel>
   <channel site="entertainment.ie" site_id="nickelodeon" lang="en" xmltv_id="Nickelodeon.uk@SD">Nickelodeon</channel>
-  <channel site="entertainment.ie" site_id="premier-sports-1" lang="en" xmltv_id="PremierSports1.ie@SD">Premier Sports 1</channel>
-  <channel site="entertainment.ie" site_id="premier-sports-2" lang="en" xmltv_id="PremierSports2.ie@SD">Premier Sports 2</channel>
   <channel site="entertainment.ie" site_id="rte-jr" lang="en" xmltv_id="RTEjr.ie@SD">RTÉ Jr</channel>
   <channel site="entertainment.ie" site_id="tg4" lang="en" xmltv_id="TG4.ie@SD">TG4</channel>
+  <channel site="entertainment.ie" site_id="tlc" lang="en" xmltv_id="TLC.uk@SD">TLC</channel>
   <channel site="foxtel.com.au" site_id="EXPO/EXP" lang="en" xmltv_id="ExpoChannel.au@SD">EXPO</channel>
   <channel site="foxtel.com.au" site_id="FOX-News/FNC" lang="en" xmltv_id="FoxNewsChannel.us@SD">FOX News</channel>
   <channel site="foxtel.com.au" site_id="Fox-Sports-News/FSN" lang="en" xmltv_id="FoxSportsNews.au@SD">Fox Sports News</channel>
@@ -201,10 +198,10 @@
   <channel site="freeview.co.uk" site_id="64257#15592" lang="en" xmltv_id="TJC.uk@SD">TJC</channel>
   <channel site="freeview.co.uk" site_id="64257#27392" lang="en" xmltv_id="TogetherTV.uk@Plus1">Together TV+1</channel>
   <channel site="freeview.co.uk" site_id="64257#14448" lang="en" xmltv_id="TrueCrime.uk@SD">TRUE CRIME</channel>
+  <channel site="freeview.co.uk" site_id="64257#22272" lang="en" xmltv_id="UDave.uk@SD">U&amp;Dave</channel>
+  <channel site="freeview.co.uk" site_id="64257#19968" lang="en" xmltv_id="UEden.uk@SD">U&amp;Eden</channel>
   <channel site="freeview.co.uk" site_id="64257#14464" lang="en" xmltv_id="WildEarth.za@SD">WildEarth</channel>
   <channel site="guidatv.sky.it" site_id="DTH#6741" lang="en" xmltv_id="FoxBusinessNetwork.us@SD">Fox Business</channel>
-  <channel site="horizon.tv" site_id="10049" lang="en" xmltv_id="AnimalPlanetEurope.uk@SD">Animal Planet HD</channel>
-  <channel site="horizon.tv" site_id="10104" lang="en" xmltv_id="Mezzo.fr@SD">Mezzo</channel>
   <channel site="horizon.tv" site_id="10119" lang="en" xmltv_id="TRTWorld.tr@SD">TRT World HD</channel>
   <channel site="horizon.tv" site_id="10128" lang="en" xmltv_id="FightBox.nl@SD">Fightbox HD</channel>
   <channel site="horizon.tv" site_id="10130" lang="en" xmltv_id="FastFunBox.nl@SD">Fast &amp; FunBox HD</channel>
@@ -213,7 +210,6 @@
   <channel site="i.mjh.nz" site_id="au/Adelaide/epg#mjh-gem-sa" lang="en" xmltv_id="9Gem.au@Adelaide">9Gem</channel>
   <channel site="i.mjh.nz" site_id="au/Adelaide/epg#mjh-go-sa" lang="en" xmltv_id="9Go.au@Adelaide">9Go!</channel>
   <channel site="i.mjh.nz" site_id="au/Adelaide/epg#mjh-life-sa" lang="en" xmltv_id="9Life.au@Adelaide">9Life</channel>
-  <channel site="i.mjh.nz" site_id="au/Adelaide/epg#mjh-10bold-sa" lang="en" xmltv_id="10Bold.au@Adelaide">10 Drama</channel>
   <channel site="i.mjh.nz" site_id="au/Adelaide/epg#mjh-abc-kids" lang="en" xmltv_id="ABCKids.au@Adelaide">ABC Kids</channel>
   <channel site="i.mjh.nz" site_id="au/Adelaide/epg#mjh-abc-news" lang="en" xmltv_id="ABCNews.au@Adelaide">ABC NEWS</channel>
   <channel site="i.mjh.nz" site_id="au/Adelaide/epg#mjh-abc-tv-plus" lang="en" xmltv_id="ABCTVPlus.au@Adelaide">ABC Family</channel>
@@ -504,7 +500,6 @@
   <channel site="i.mjh.nz" site_id="PlutoTV/us#6508be683a0d700008c534e4" lang="en" xmltv_id="ABCNewsLive.us@SD">ABC News Live</channel>
   <channel site="i.mjh.nz" site_id="PlutoTV/us#64dab1f835425100080e1e7b" lang="en" xmltv_id="AcapulcoShore.us@US">Acapulco Shore</channel>
   <channel site="i.mjh.nz" site_id="PlutoTV/us#5e84f54a82f05300080e6746" lang="en" xmltv_id="AmericasTestKitchen.us@SD">America's Test Kitchen</channel>
-  <channel site="i.mjh.nz" site_id="PlutoTV/us#5e1f7da4bc7d740009831259" lang="en" xmltv_id="AmericasVoiceNews.us@SD">America's Voice News</channel>
   <channel site="i.mjh.nz" site_id="PlutoTV/us#60a3d889a5b3690008dc7fe8" lang="en" xmltv_id="BarRescue.us@SD">Bar Rescue</channel>
   <channel site="i.mjh.nz" site_id="PlutoTV/us#5ebc8688f3697d00072f7cf8" lang="en" xmltv_id="BellatorMMA.us@SD">Bellator MMA</channel>
   <channel site="i.mjh.nz" site_id="PlutoTV/us#60f760bbdf090700075d7bfe" lang="en" xmltv_id="BestofDrPhil.us@SD">Best of Dr. Phil</channel>
@@ -675,7 +670,6 @@
   <channel site="i.mjh.nz" site_id="Roku/all#c7254defc71c54e170206329d0d55c43" lang="en" xmltv_id="BBCDrama.uk">BBC Drama</channel>
   <channel site="i.mjh.nz" site_id="Roku/all#c490011275a8562b87366dbf80b62af2" lang="en" xmltv_id="Cinevault80s.us">CINEVAULT</channel>
   <channel site="i.mjh.nz" site_id="Roku/all#d93912b4b21158fd95af2ceb8979c586" lang="en" xmltv_id="DoveChannel.us@SD">Dove</channel>
-  <channel site="i.mjh.nz" site_id="Roku/all#d748045d77105901b8e25fcc34aa9e2f" lang="en" xmltv_id="AmericasVoice.us@SD">America's Voice</channel>
   <channel site="i.mjh.nz" site_id="Roku/all#eb1dbd690001553eacdf32d7b155b933" lang="en" xmltv_id="SparkTV.uk@SD">SPARK TV</channel>
   <channel site="i.mjh.nz" site_id="Roku/all#f230a0c3f7ba5804b42d88f5d3c20002" lang="en" xmltv_id="XploreTV.us@SD">XPLORE</channel>
   <channel site="i.mjh.nz" site_id="Roku/all#f1584888a8625b1abf77aecb4690abe0" lang="en" xmltv_id="RevandRoll.us@SD">Rev and Roll</channel>
@@ -692,9 +686,14 @@
   <channel site="i.mjh.nz" site_id="SamsungTVPlus/us#USAJ340000677" lang="en" xmltv_id="MagellanTVNow.us@SD">MagellanTV Wildest</channel>
   <channel site="i.mjh.nz" site_id="SamsungTVPlus/us#USBA3000043LH" lang="en" xmltv_id="SamsungWildlife.us@SD">Samsung Wild Life</channel>
   <channel site="i.mjh.nz" site_id="SamsungTVPlus/us#USBC2400019EF" lang="en" xmltv_id="ZooMoo.sg@SD">ZooMoo</channel>
+  <channel site="i.mjh.nz" site_id="SkyGo/epg#sky.512" lang="en" xmltv_id="Bravo.nz@Plus1">Bravo +1</channel>
+  <channel site="i.mjh.nz" site_id="SkyGo/epg#sky.13" lang="en" xmltv_id="eden.nz@SD">eden</channel>
   <channel site="i.mjh.nz" site_id="SkyGo/epg#sky.206" lang="en" xmltv_id="Firstlight.nz@SD">Firstlight</channel>
   <channel site="i.mjh.nz" site_id="SkyGo/epg#sky.21" lang="en" xmltv_id="HGTV.nz@SD">HGTV</channel>
   <channel site="i.mjh.nz" site_id="SkyGo/epg#sky.86" lang="en" xmltv_id="ParliamentTV.nz@SD">Parliament</channel>
+  <channel site="i.mjh.nz" site_id="SkyGo/epg#sky.24" lang="en" xmltv_id="Rush.nz@SD">Rush</channel>
+  <channel site="i.mjh.nz" site_id="SkyGo/epg#sky.4" lang="en" xmltv_id="SkyOpen.nz@SD">Sky Open</channel>
+  <channel site="i.mjh.nz" site_id="SkyGo/epg#sky.503" lang="en" xmltv_id="Three.nz@Plus1">Three +1</channel>
   <channel site="i.mjh.nz" site_id="SkyGo/epg#sky.501" lang="en" xmltv_id="TVNZ1.nz@Plus1">TVNZ 1 +1</channel>
   <channel site="i.mjh.nz" site_id="SkyGo/epg#sky.502" lang="en" xmltv_id="TVNZ2.nz@Plus1">TVNZ 2 +1</channel>
   <channel site="i.mjh.nz" site_id="SkyGo/epg#sky.504" lang="en" xmltv_id="TVNZDUKE.nz@Plus1">TVNZ DUKE +1</channel>
@@ -703,7 +702,6 @@
   <channel site="m.tv.sms.cz" site_id="Baby+TV" lang="en" xmltv_id="BabyTV.uk@UK">Baby TV</channel>
   <channel site="m.tv.sms.cz" site_id="CCTV4+Europe" lang="en" xmltv_id="CCTV4Europe.cn@SD">CCTV4 Europe</channel>
   <channel site="m.tv.sms.cz" site_id="English+Club+TV" lang="en" xmltv_id="EnglishClubTV.uk@SD">English Club TV</channel>
-  <channel site="m.tv.sms.cz" site_id="Eurochannel" lang="en" xmltv_id="Eurochannel.uk@SD">Eurochannel</channel>
   <channel site="m.tv.sms.cz" site_id="Gametoon+HD+%28hr%29" lang="en" xmltv_id="Gametoon.nl@SD">Gametoon HD (hr)</channel>
   <channel site="m.tv.sms.cz" site_id="myZen" lang="en" xmltv_id="MyZenTV.fr@SD">myZen</channel>
   <channel site="m.tv.sms.cz" site_id="Nautical+Channel" lang="en" xmltv_id="NauticalChannel.it@SD">Nautical Channel</channel>
@@ -712,10 +710,8 @@
   <channel site="m.tv.sms.cz" site_id="Russian+Travel+Guide" lang="en" xmltv_id="RTGTV.ru@SD">Russian Travel Guide</channel>
   <channel site="m.tv.sms.cz" site_id="Trace+Sports" lang="en" xmltv_id="TraceSportStars.fr@HD">Trace Sports</channel>
   <channel site="m.tv.sms.cz" site_id="Wild+TV" lang="en" xmltv_id="WildTV.ca@SD">Wild TV</channel>
-  <channel site="melita.com" site_id="4cc8d963-e42b-431e-b4d0-730da5505f21" lang="en" xmltv_id="CartoonNetworkMENA.uk@SD">Cartoon Network</channel>
   <channel site="melita.com" site_id="6d7fbb66-a86a-46ef-9cb4-bee3594bfc39" lang="en" xmltv_id="HGTV.it@SD">HGTV HD</channel>
   <channel site="melita.com" site_id="9b2ff2da-b9d9-4ef7-be19-c16f7b6981f3" lang="en" xmltv_id="Eurosport1.fr@France">Eurosport HD</channel>
-  <channel site="melita.com" site_id="214cf4b1-2b21-4da7-90d1-a5bf2f288d7b" lang="en" xmltv_id="InvestigationDiscoveryEurope.us@SD">ID HD</channel>
   <channel site="melita.com" site_id="3e2db904-efad-4904-ab64-7d1ddabb251f" lang="en" xmltv_id="DisneyChannelEMEA.uk@SD">Disney Channel</channel>
   <channel site="melita.com" site_id="024900dd-988d-4875-b86d-b1615556dfe4" lang="en" xmltv_id="GODTV.uk@SD">GOD TV</channel>
   <channel site="melita.com" site_id="90866e92-bb52-4842-b00d-ae2bad9dfec6" lang="en" xmltv_id="SmashTV.mt@SD">Smash TV</channel>
@@ -730,7 +726,6 @@
   <channel site="mncvision.id" site_id="47" lang="en" xmltv_id="DreamWorksChannelAsia.us@SD">Dreamworks</channel>
   <channel site="mncvision.id" site_id="161" lang="en" xmltv_id="KIX.hk@SD">KIX</channel>
   <channel site="mncvision.id" site_id="19" lang="en" xmltv_id="Thrill.hk@SD">Thrill</channel>
-  <channel site="mytelly.co.uk" site_id="195/nick-jr" lang="en" xmltv_id="NickJr.uk@SD">Nick Jr.</channel>
   <channel site="mytelly.co.uk" site_id="229/mutv" lang="en" xmltv_id="MUTV.uk@SD">MUTV</channel>
   <channel site="mytelly.co.uk" site_id="1357/cartoonito" lang="en" xmltv_id="Cartoonito.uk@SD">Cartoonito</channel>
   <channel site="mytelly.co.uk" site_id="1511/cnbc-uk" lang="en" xmltv_id="CNBCUK.uk@SD">CNBC UK</channel>
@@ -740,7 +735,6 @@
   <channel site="mytelly.co.uk" site_id="2256/qvc-beauty" lang="en" xmltv_id="QVCBeauty.uk@SD">QVC Beauty</channel>
   <channel site="mytelly.co.uk" site_id="2257/qvc-extra" lang="en" xmltv_id="QVCExtra.uk@SD">QVC Extra</channel>
   <channel site="mytelly.co.uk" site_id="2259/qvc-style" lang="en" xmltv_id="QVCStyle.uk@SD">QVC Style</channel>
-  <channel site="mytelly.co.uk" site_id="2394/sky-kids" lang="en" xmltv_id="SkyKids.uk@SD">Sky Kids</channel>
   <channel site="mytvsuper.com" site_id="CCNA" lang="en" xmltv_id="CNAInternational.sg@SD">Channel NewsAsia</channel>
   <channel site="neo.io" site_id="bbc-first" lang="en" xmltv_id="BBCFirst.uk@Benelux">BBC First</channel>
   <channel site="neo.io" site_id="funbox" lang="en" xmltv_id="FunBoxUHD.nl@SD">FunBox 4K</channel>
@@ -750,7 +744,6 @@
   <channel site="nowplayer.now.com" site_id="782" lang="en" xmltv_id="ZeeTVAsiaPacific.sg@SD">Zee TV</channel>
   <channel site="nzxmltv.com" site_id="xmltv/guide#41" lang="en" xmltv_id="WairarapaTV.nz@SD">Wairarapa TV</channel>
   <channel site="nzxmltv.com" site_id="xmltv/guide#200" lang="en" xmltv_id="Channel200.nz@SD">CH200</channel>
-  <channel site="ontvtonight.com" site_id="ca#69034386/nfl-redzone-hdtv" lang="en" xmltv_id="NFLRedZone.us@SD">NFL RedZone HDTV</channel>
   <channel site="ontvtonight.com" site_id="us#69048344/abc" lang="en" xmltv_id="ABC.us@East">ABC</channel>
   <channel site="ontvtonight.com" site_id="us#7224220194/acc-network" lang="en" xmltv_id="ACCNetwork.us@SD">ACC Network</channel>
   <channel site="ontvtonight.com" site_id="us#69047235/animal-planet-east" lang="en" xmltv_id="AnimalPlanet.us@East">Animal Planet (East)</channel>
@@ -761,15 +754,10 @@
   <channel site="ontvtonight.com" site_id="us#69026454/espn2-hdtv" lang="en" xmltv_id="ESPN2.us@SD">ESPN2 HDTV</channel>
   <channel site="ontvtonight.com" site_id="us#69023272/espn-hdtv" lang="en" xmltv_id="ESPN.us@SD">ESPN HDTV</channel>
   <channel site="ontvtonight.com" site_id="us#69026524/espnu" lang="en" xmltv_id="ESPNU.us@SD">ESPNU</channel>
-  <channel site="ontvtonight.com" site_id="us#69031638/hbo-comedy-hdtv-east" lang="en" xmltv_id="HBOComedy.us@East">HBO Comedy HDTV (East)</channel>
   <channel site="ontvtonight.com" site_id="us#69023748/the-nfl-network" lang="en" xmltv_id="NFLNetwork.us@SD">The NFL Network</channel>
-  <channel site="ontvtonight.com" site_id="us#69032265/showtime-2-east" lang="en" xmltv_id="Showtime2.us@East">Showtime 2 (East)</channel>
   <channel site="ontvtonight.com" site_id="us#69049896/showtime-familyzone-east" lang="en" xmltv_id="ShowtimeFamilyZone.us@East">Showtime FamilyZone (East)</channel>
-  <channel site="ontvtonight.com" site_id="us#69032257/showtime-showcase-hdtv-east" lang="en" xmltv_id="ShowtimeShowcase.us@East">Showtime Showcase HDTV (East)</channel>
   <channel site="ontvtonight.com" site_id="us#69023900/starz-hd-east" lang="en" xmltv_id="Starz.us@East">STARZ HD (East)</channel>
   <channel site="ontvtonight.com" site_id="us#69023898/starz-comedy-east" lang="en" xmltv_id="StarzComedy.us@East">Starz Comedy (East)</channel>
-  <channel site="ontvtonight.com" site_id="us#69023464/starz-edge-east" lang="en" xmltv_id="StarzEdge.us@East">Starz Edge (East)</channel>
-  <channel site="ontvtonight.com" site_id="us#69024152/starz-encore-hd-east" lang="en" xmltv_id="StarzEncore.us@East">STARZ ENCORE HD (East)</channel>
   <channel site="ontvtonight.com" site_id="us#69046986/tbs-superstation-east" lang="en" xmltv_id="TBS.us@East">TBS Superstation (East)</channel>
   <channel site="ontvtonight.com" site_id="us#69034109/trutv-hdtv-east" lang="en" xmltv_id="truTV.us@East">truTV HDTV (East)</channel>
   <channel site="osn.com" site_id="212" lang="en" xmltv_id="CrimePlusInvestigation.us@SD">C &amp; I</channel>
@@ -777,12 +765,7 @@
   <channel site="osn.com" site_id="5663" lang="en" xmltv_id="NickelodeonArabia.ae@SD">Nickelodeon HD</channel>
   <channel site="osn.com" site_id="5670" lang="en" xmltv_id="NickJrArabia.ae@SD">Nick Jr HD</channel>
   <channel site="osn.com" site_id="5671" lang="en" xmltv_id="NicktoonsArabia.ae@SD">NickToons HD</channel>
-  <channel site="osn.com" site_id="4501" lang="en" xmltv_id="OSNMezze.ae@SD">OSNtv Mezze</channel>
-  <channel site="osn.com" site_id="302" lang="en" xmltv_id="OSNMoviesAction.ae@SD">OSNtv Movies Action</channel>
-  <channel site="osn.com" site_id="4503" lang="en" xmltv_id="OSNMoviesHollywood.ae@SD">OSNtv Movies Hollywood</channel>
-  <channel site="osn.com" site_id="304" lang="en" xmltv_id="OSNShowcase.ae@SD">OSNtv Showcase</channel>
   <channel site="osn.com" site_id="9047" lang="en" xmltv_id="SaudiThaqafiyaTV.sa@SD">Al Thaqafeya</channel>
-  <channel site="osn.com" site_id="308" lang="en" xmltv_id="TLCArabia.us@SD">TLC HD</channel>
   <channel site="plex.tv" site_id="6577ab54f8a8e7d24bc86ed3" lang="en" xmltv_id="KNXVTV611.us@HD">KNXV</channel>
   <channel site="pluto.tv" site_id="62cd74e38f6f0d000798cd93" lang="en" xmltv_id="PlutoTVSport.se@SE">Pluto TV Sport</channel>
   <channel site="programtv.onet.pl" site_id="sbn-630" lang="en" xmltv_id="SBNTVInternational.us@SD">SBN</channel>
@@ -810,20 +793,17 @@
   <channel site="sky.com" site_id="GB#1228" lang="en" xmltv_id="LoveWorldUK.ng@SD">LoveWorld HD</channel>
   <channel site="sky.com" site_id="GB#4460" lang="en" xmltv_id="MadaniChannelEnglish.pk@SD">Madani Chnl</channel>
   <channel site="sky.com" site_id="GB#3202" lang="en" xmltv_id="MTA1World.uk@HD">MTA1 World HD</channel>
-  <channel site="sky.com" site_id="GB#4340" lang="en" xmltv_id="NickJrToo.uk@SD">NickJrPeppa</channel>
   <channel site="sky.com" site_id="GB#3715" lang="en" xmltv_id="NoorTV.uk@SD">Noor TV</channel>
   <channel site="sky.com" site_id="GB#1041" lang="en" xmltv_id="PanjabTV.uk@SD">Panjab TV</channel>
   <channel site="sky.com" site_id="GB#1011" lang="en" xmltv_id="PBC.uk@SD">PBC</channel>
   <channel site="sky.com" site_id="GB#3355" lang="en" xmltv_id="SangatTV.uk@SD">Sangat</channel>
   <channel site="sky.com" site_id="GB#4054" lang="en" xmltv_id="SkyNews.ie@HD">Sky News HD</channel>
-  <channel site="startimestv.com" site_id="460" lang="en" xmltv_id="TCMCinema.fr@SD">TCM</channel>
   <channel site="tapdmv.com" site_id="40457bed-1f64-4833-adc9-1ff9015788a4" lang="en" xmltv_id="TAPSports.ph@SD">tapsports</channel>
   <channel site="tapdmv.com" site_id="24249e64-374c-4c32-bc02-1bfa953fa5ea" lang="en" xmltv_id="PremierSports.ph@SD">premiersports1</channel>
   <channel site="tapdmv.com" site_id="c8997290-0446-455e-9b55-ca3c749786b6" lang="en" xmltv_id="PremierSports2.ph@SD">premiersports2</channel>
   <channel site="tataplay.com" site_id="1487" lang="en" xmltv_id="NewsXWorld.in@HD">NewsX World</channel>
   <channel site="tataplay.com" site_id="1290" lang="en" xmltv_id="TVRIWorld.id@SD">TVRI World</channel>
   <channel site="tcm.com" site_id="tcm" lang="en" xmltv_id="TCM.us@East">TCM</channel>
-  <channel site="teliatv.ee" site_id="en#55" lang="en" xmltv_id="CartoonNetworkCEE.uk@Russia">Cartoon Network</channel>
   <channel site="toonamiaftermath.com" site_id="Toonami Aftermath EST" lang="en" xmltv_id="ToonamiAftermath.us@East">Toonami Aftermath East</channel>
   <channel site="tv.blue.ch" site_id="366" lang="en" xmltv_id="RTRPlaneta.ru@Europe">RTR Planeta</channel>
   <channel site="tv24.se" site_id="horse-country" lang="en" xmltv_id="HorseCountryTV.uk@SD">Horse &amp; Country</channel>
@@ -836,18 +816,14 @@
   <channel site="tvguide.com" site_id="9200004683" lang="en" xmltv_id="NationalGeographicWild.us@East">National Geographic Wild</channel>
   <channel site="tvguide.com" site_id="9200004848" lang="en" xmltv_id="CartoonNetwork.us@East">Cartoon Network</channel>
   <channel site="tvguide.com" site_id="9200004852" lang="en" xmltv_id="DisneyXD.us@East">Disney XD</channel>
-  <channel site="tvguide.com" site_id="9200004889" lang="en" xmltv_id="AE.us@East">A&amp;E</channel>
   <channel site="tvguide.com" site_id="9200006932" lang="en" xmltv_id="FX.us@East">FX</channel>
   <channel site="tvguide.com" site_id="9200006939" lang="en" xmltv_id="Nickelodeon.us@East">Nickelodeon</channel>
-  <channel site="tvguide.com" site_id="9200006942" lang="en" xmltv_id="Freeform.us@East">Freeform</channel>
   <channel site="tvguide.com" site_id="9200006977" lang="en" xmltv_id="StarzKidsFamily.us@East">STARZ Kids &amp; Family</channel>
-  <channel site="tvguide.com" site_id="9200009223" lang="en" xmltv_id="MLBNetwork.us@SD">MLB Network</channel>
   <channel site="tvguide.com" site_id="9200009245" lang="en" xmltv_id="DestinationAmerica.us@SD">Destination America</channel>
   <channel site="tvguide.com" site_id="9200009884" lang="en" xmltv_id="FoxSports2.us@HD">FOX Sports 2</channel>
   <channel site="tvguide.com" site_id="9200011769" lang="en" xmltv_id="Reelz.us@SD">Reelz</channel>
   <channel site="tvguide.com" site_id="9200012085" lang="en" xmltv_id="CMT.us@East">CMT</channel>
   <channel site="tvguide.com" site_id="9200012343" lang="en" xmltv_id="E.us@East">E!</channel>
-  <channel site="tvguide.com" site_id="9200012412" lang="en" xmltv_id="FanDuelTV.us@SD">FanDuel TV</channel>
   <channel site="tvguide.com" site_id="9200014754" lang="en" xmltv_id="MTV.us@East">MTV</channel>
   <channel site="tvguide.com" site_id="9200016034" lang="en" xmltv_id="HallmarkChannel.us@East">Hallmark</channel>
   <channel site="tvguide.com" site_id="9200016601" lang="en" xmltv_id="HLN.us@SD">HLN</channel>
@@ -856,21 +832,15 @@
   <channel site="tvguide.com" site_id="9200018514" lang="en" xmltv_id="CBS.us@East">CBS National</channel>
   <channel site="tvguide.com" site_id="9200018644" lang="en" xmltv_id="FXX.us@East">FXX</channel>
   <channel site="tvguide.com" site_id="9200019858" lang="en" xmltv_id="GameShowNetwork.us@East">Game Show Network</channel>
-  <channel site="tvguide.com" site_id="9200020452" lang="en" xmltv_id="Lifetime.us@East">Lifetime</channel>
   <channel site="tvguide.com" site_id="9200020460" lang="en" xmltv_id="FYI.us@East">FYI</channel>
   <channel site="tvguide.com" site_id="9200020469" lang="en" xmltv_id="Nicktoons.us@East">Nicktoons</channel>
-  <channel site="tvguide.com" site_id="9233000035" lang="en" xmltv_id="TravelChannel.us@East">Travel</channel>
   <channel site="tvguide.com" site_id="9233000037" lang="en" xmltv_id="VH1.us@East">VH1</channel>
-  <channel site="tvguide.com" site_id="9233001687" lang="en" xmltv_id="SundanceTV.us@East">Sundance TV</channel>
   <channel site="tvguide.com" site_id="9233001847" lang="en" xmltv_id="MNT.us@East">MyNetworkTV National</channel>
   <channel site="tvguide.com" site_id="9233002271" lang="en" xmltv_id="Fox.us@East">FOX</channel>
   <channel site="tvguide.com" site_id="9233002310" lang="en" xmltv_id="NationalGeographic.us@East">National Geographic</channel>
   <channel site="tvguide.com" site_id="9233004102" lang="en" xmltv_id="DiscoveryChannel.us@East">Discovery</channel>
   <channel site="tvguide.com" site_id="9233004106" lang="en" xmltv_id="USANetwork.us@East">USA</channel>
-  <channel site="tvguide.com" site_id="9233004112" lang="en" xmltv_id="TLC.us@East">TLC</channel>
   <channel site="tvguide.com" site_id="9233004141" lang="en" xmltv_id="PBS.us@East">PBS HD</channel>
-  <channel site="tvguide.com" site_id="9233005443" lang="en" xmltv_id="GolfChannel.us@SD">Golf</channel>
-  <channel site="tvguide.com" site_id="9233005931" lang="en" xmltv_id="BET.us@East">BET</channel>
   <channel site="tvguide.com" site_id="9233007153" lang="en" xmltv_id="NickJr.us@East">Nick Jr.</channel>
   <channel site="tvguide.com" site_id="9233008002" lang="en" xmltv_id="History.us@East">History</channel>
   <channel site="tvguide.com" site_id="9233008440" lang="en" xmltv_id="FoxSports1.us@HD">FOX Sports 1</channel>
@@ -884,10 +854,8 @@
   <channel site="tvguide.com" site_id="9233011488" lang="en" xmltv_id="Fuse.us@East">Fuse HD</channel>
   <channel site="tvguide.com" site_id="9233011830" lang="en" xmltv_id="TNT.us@East">TNT</channel>
   <channel site="tvguide.com" site_id="9233011931" lang="en" xmltv_id="CinemaxClassics.us@East">Cinemax Classics</channel>
-  <channel site="tvguide.com" site_id="9233013235" lang="en" xmltv_id="CBSSportsNetworkUSA.us@SD">CBS Sports Network</channel>
   <channel site="tvguide.com" site_id="9233013810" lang="en" xmltv_id="ParamountNetwork.us@East">Paramount Network</channel>
   <channel site="tvguide.com" site_id="9233013815" lang="en" xmltv_id="TheWeatherChannel.us@SD">The Weather</channel>
-  <channel site="tvguide.com" site_id="9233015305" lang="en" xmltv_id="TheMovieChannel.us@East">The Movie</channel>
   <channel site="tvguide.com" site_id="9233015766" lang="en" xmltv_id="CinemaxHits.us@East">Cinemax Hits</channel>
   <channel site="tvguide.com" site_id="9233015768" lang="en" xmltv_id="AmericanHeroesChannel.us@SD">American Heroes</channel>
   <channel site="tvguide.com" site_id="9233015844" lang="en" xmltv_id="Boomerang.us@SD">Boomerang</channel>
@@ -897,14 +865,12 @@
   <channel site="tvpassport.com" site_id="charge/15228" lang="en" xmltv_id="Charge.us@SD">CHARGE!</channel>
   <channel site="tvpassport.com" site_id="estv-hd/18805" lang="en" xmltv_id="ESTV.us@SD">ES.TV HD</channel>
   <channel site="tvpassport.com" site_id="fox-deportes-hd/10502" lang="en" xmltv_id="FoxDeportes.us@SD">Fox Deportes HD</channel>
-  <channel site="tvpassport.com" site_id="fx-networks-canada/10026" lang="en" xmltv_id="FX.ca@SD">FX Networks Canada</channel>
   <channel site="tvpassport.com" site_id="hope-channel/6827" lang="en" xmltv_id="HopeChannelNorthAmerica.us@SD">Hope Channel</channel>
   <channel site="tvpassport.com" site_id="hsn-2/13495" lang="en" xmltv_id="HSN2.us@SD">HSN 2</channel>
   <channel site="tvpassport.com" site_id="laff--network-hd/20170" lang="en" xmltv_id="Laff.us@SD">Laff - Network HD</channel>
   <channel site="tvpassport.com" site_id="ontario-legislature/417" lang="en" xmltv_id="LegislativeAssemblyofOntario.ca@SD">Ontario Legislature</channel>
   <channel site="tvpassport.com" site_id="mtv-classic--east/2093" lang="en" xmltv_id="MTVClassic.us@East">MTV Classic - East</channel>
   <channel site="tvpassport.com" site_id="mtv-live-hd/6081" lang="en" xmltv_id="MTVLive.us@SD">MTV Live HD</channel>
-  <channel site="tvpassport.com" site_id="nba-tv-canada-tv-hd/3615" lang="en" xmltv_id="NBATVCanada.ca@SD">NBA TV Canada TV HD</channel>
   <channel site="tvpassport.com" site_id="one-america-news-network/12614" lang="en" xmltv_id="OneAmericaNewsNetwork.us@SD">One America News Network</channel>
   <channel site="tvpassport.com" site_id="pbs-kids-247/31867" lang="en" xmltv_id="PBSKids.us@SD">PBS KIDS 24/7</channel>
   <channel site="tvpassport.com" site_id="positiv/4456" lang="en" xmltv_id="PositivTV.us@SD">PosiTiV</channel>
@@ -914,10 +880,8 @@
   <channel site="tvpassport.com" site_id="abc-wfts-tampa-bay-fl-hd/5719" lang="en" xmltv_id="WFTSTV321.us@HD">ABC (WFTS) Tampa Bay, FL HD</channel>
   <channel site="tvpassport.com" site_id="pbs-world/10214" lang="en" xmltv_id="WorldChannel.us@SD">PBS World</channel>
   <channel site="tvpassport.com" site_id="yes-network/1953" lang="en" xmltv_id="YesNetwork.us@SD">YES Network</channel>
-  <channel site="tvtv.us" site_id="10996" lang="en" xmltv_id="NESN.us@SD">NESN</channel>
   <channel site="tvtv.us" site_id="10999" lang="en" xmltv_id="News12LongIsland.us@SD">News12 Long Island</channel>
   <channel site="tvtv.us" site_id="11066" lang="en" xmltv_id="INSP.us@SD">INSP</channel>
-  <channel site="tvtv.us" site_id="11104" lang="en" xmltv_id="NBCSportsBoston.us@SD">NBC Sports Boston</channel>
   <channel site="tvtv.us" site_id="11253" lang="en" xmltv_id="NTDTV.us@East">NTD TV</channel>
   <channel site="tvtv.us" site_id="11514" lang="en" xmltv_id="WorldHarvestTV.us@SD">World Harvest TV</channel>
   <channel site="tvtv.us" site_id="12309" lang="en" xmltv_id="News12Westchester.us@SD">News12 Westchester</channel>
@@ -930,8 +894,7 @@
   <channel site="tvtv.us" site_id="21781" lang="en" xmltv_id="TheWordNetwork.us@SD">The Word Network</channel>
   <channel site="tvtv.us" site_id="25148" lang="en" xmltv_id="RFDTV.us@SD">RFD-TV</channel>
   <channel site="tvtv.us" site_id="26643" lang="en" xmltv_id="GemShoppingNetwork.us@SD">Gem Shopping Network</channel>
-  <channel site="tvtv.us" site_id="26849" lang="en" xmltv_id="CNBCWorld.us@SD">CNBC World</channel>
-  <channel site="tvtv.us" site_id="27512" lang="en" xmltv_id="News12Conneticut.us@SD">News12 Conneticut</channel>
+  <channel site="tvtv.us" site_id="27512" lang="en" xmltv_id="News12Connecticut.us@SD">News12 Conneticut</channel>
   <channel site="tvtv.us" site_id="34394" lang="en" xmltv_id="TeleHit.mx@SD">TeleHit</channel>
   <channel site="tvtv.us" site_id="44895" lang="en" xmltv_id="AWE.us@SD">AWE</channel>
   <channel site="tvtv.us" site_id="46292" lang="en" xmltv_id="News12Brooklyn.us@SD">News12 Brooklyn</channel>
