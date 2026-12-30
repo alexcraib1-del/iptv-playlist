@@ -11,8 +11,10 @@ CLTV 36 | HTTP 404 | https://live.cltv36.tv:5443/LiveApp/streams/cltvlive.m3u8
 CMTv Kenya | HTTP 404 | https://goliveafrica.media:9998/live/64ede813cfe1a/index.m3u8
 CNN | HTTP 404 | https://tvsen6.aynaott.com/cnn/index.m3u8
 CP24 | HTTP 404 | https://tvsen6.aynaott.com/cp24/index.m3u8
+Channel S | HTTP 404 | https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/channels.stream/live-orgin/channels.stream/playlist.m3u8
 Clergy TV | HTTP 404 | https://goliveafrica.media:9998/live/650452cf2ddb2/index.m3u8
 Distrito Comedia | HTTP 404 | http://45.5.57.58:8000/play/a07n/index.m3u8
+EAC News TV | HTTP 404 | https://live.eac-news.com/LiveApp/streams/eacnews.m3u8
 EBN TV | HTTP 404 | https://goliveafrica.media:9998/live/65d8475d1e6cb/index.m3u8
 Elevate TV | HTTP 404 | https://goliveafrica.media:9998/live/64a98a7eac12a/index.m3u8
 Escambia County TV ECTV (Escambia County FL) | HTTP 404 | https://cpcdn.azureedge.net/ESCAMBIACOFLLIVE1/ESCAMBIACOFLLIVE1/playlist.m3u8
@@ -33,10 +35,12 @@ ICTV | HTTP 404 | https://goliveafrica.media:9998/live/659a7f33bed3f/index.m3u8
 India Today | HTTP 404 | https://d1rc86nwwc9fag.cloudfront.net/vglive-sk-293160/master.m3u8
 JCM TV | HTTP 404 | https://goliveafrica.media:9998/live/646c92d07b16c/index.m3u8
 KSTV Uganda | HTTP 404 | https://live.esteem.africa/kstv/hls/0/stream.m3u8
+Kantipur TV | HTTP 404 | https://ktvhdsg.ekantipur.com:8443/high_quality_85840165/hd/kantipurtv/hd_1080/chunks.m3u8
 Kartoon Channel! | HTTP 404 | https://rarelivetv8080.neocities.org/USA_KARTOON_CHANNEL/index.m3u8
 Kass TV | HTTP 404 | https://goliveafrica.media:9998/live/62f643cdca8cf/index.m3u8
 Laff | HTTP 404 | https://tvsen3.aynaott.com/UC6a8nsf/index.m3u8
 Lakewood Channel 8 (Lakewood CO) | HTTP 404 | https://live8fd.lakewood.org/live-2/live/live.m3u8
+Le Monde en 24h | HTTP 404 | https://stream.berosat.live/hls/monde24h-tv-index/monde24h-tv-index.m3u8
 Lex TV | HTTP 404 | https://cdn3.wowza.com/5/M0lyamVmM2JWcjhQ/lfucg/G0264_005/playlist.m3u8
 Lighting Lives Blessing Nations His Light (LLBN) | HTTP 404 | https://brightstar-hislight-pull-secure.akamaized.net/brightstarhislight/stream.m3u8
 Lindell TV | HTTP 404 | https://rumble.com/live-hls/6v67mu/playlist.m3u8
@@ -57,6 +61,7 @@ Movies Now HD | HTTP 404 | http://27.124.71.27/Movies_Now/index.m3u8
 NBC 1 | HTTP 404 | https://hls2.nbcplus.na/hls/high_nbc1.m3u8
 NESN | HTTP 404 | http://23.237.104.106:8080/USA_NESN/index.m3u8
 NTA International | HTTP 404 | https://api.visionip.tv/live/ASHTTP/visiontvuk-entertainment-ntai-hsslive-25f-4x3-MB/playlist.m3u8
+New Canaan Television 79 (NCTV79) (New Canaan CT) | HTTP 404 | https://livestream.telvue.com/nctv791/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
 New Vision TV | HTTP 404 | https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_027/Stream/playlist.m3u8
 Nice TV Kenya | HTTP 404 | https://goliveafrica.media:9998/live/64ada04aa7678/index.m3u8
 Njata TV | HTTP 404 | https://goliveafrica.media:9998/live/625816e585a2b/index.m3u8
@@ -67,7 +72,6 @@ Pillar TV | HTTP 404 | https://goliveafrica.media:9998/live/627e198474bd1/index.
 Quest TV | HTTP 404 | https://media2.streambrothers.com:19360/8028/8028.m3u8
 Raia TV | HTTP 404 | https://goliveafrica.media:9998/live/64873b6222c93/index.m3u8
 Red Bull TV SD | HTTP 404 | https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master_3360.m3u8
-Rocky Hill Government Access Channel 16 | HTTP 404 | https://securestream9.champds.com/LIVE/RockyHillCTLIVE/RockyHillCTLIVE.m3u8
 SGTV (Seminole County FL) | HTTP 404 | https://live.seminolecountyfl.gov/live-2/live/stream-1/live.m3u8
 Silverbird News 24 | HTTP 404 | https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_029/Stream/playlist.m3u8
 Swerve Combat | HTTP 404 | https://linear-253.frequency.stream/dist/stirr/253/hls/master/playlist.m3u8
@@ -93,4 +97,3 @@ WITN 22 (Wilmington DE) | HTTP 404 | https://witn.cablecast.tv/live-4/live/live.
 Willow | HTTP 404 | https://tvsen5.aynaott.com/willowhd/index.m3u8
 Willow | HTTP 404 | https://tvsen7.aynaott.com/rEBp38Ax/index.m3u8
 X 102.7 FM | HTTP 404 | https://stream.castr.com/65dee3aad6beacddbd6cd1af/live_21e811c0d60d11eeaa1a471c2c967e4a/index.m3u8
-aurLife HD | HTTP 404 | http://124.109.47.101/hls/stream1.m3u8
