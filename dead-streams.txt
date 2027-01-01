@@ -1,6 +1,7 @@
 3 Stones TV | HTTP 404 | https://goliveafrica.media:9998/live/64d21e682fd26/index.m3u8
 ABC (WPLG-DT1) Miami FL | HTTP 404 | https://pubads.g.doubleclick.net/ssai/event/tQD6w9OJQVOobcyV3Dammw/master.m3u8
 AXS TV | HTTP 404 | https://tvsen3.aynaott.com/P2fJzfsg/index.m3u8
+Adinkra TV | HTTP 404 | https://59d39900ebfb8.streamlock.net/adinkratvny/adinkratvny/playlist.m3u8
 Afrique54 TV | HTTP 404 | https://video1.getstreamhosting.com:1936/8318/8318/playlist.m3u8
 AnewZ TV | HTTP 404 | http://svln.li/anewz.m3u8
 ArubaTV + | HTTP 404 | https://rtmpcontrol.com:1936/atvplus/ngrp:atvplus_all/playlist.m3u8
@@ -12,12 +13,15 @@ CMTv Kenya | HTTP 404 | https://goliveafrica.media:9998/live/64ede813cfe1a/index
 CNN | HTTP 404 | https://tvsen6.aynaott.com/cnn/index.m3u8
 Channel S | HTTP 404 | https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/channels.stream/live-orgin/channels.stream/playlist.m3u8
 Clergy TV | HTTP 404 | https://goliveafrica.media:9998/live/650452cf2ddb2/index.m3u8
+Da Vinci Asia Vietnam | HTTP 404 | https://vmttv.dpdns.org/tv360?id=davinci-hd
+Disney Channel EMEA | HTTP 404 | http://5.57.74.130/Disney/index.m3u8
 Distrito Comedia | HTTP 404 | http://45.5.57.58:8000/play/a07n/index.m3u8
 EAC News TV | HTTP 404 | https://live.eac-news.com/LiveApp/streams/eacnews.m3u8
 EBN TV | HTTP 404 | https://goliveafrica.media:9998/live/65d8475d1e6cb/index.m3u8
 ERi-TV 1 | HTTP 404 | https://jmc-live.ercdn.net/eritreatv/eritreatv.m3u8
 Elevate TV | HTTP 404 | https://goliveafrica.media:9998/live/64a98a7eac12a/index.m3u8
 Escambia County TV ECTV (Escambia County FL) | HTTP 404 | https://cpcdn.azureedge.net/ESCAMBIACOFLLIVE1/ESCAMBIACOFLLIVE1/playlist.m3u8
+FORT TV | HTTP 404 | https://fort.co-works.org/memfs/87017643-274a-4bc0-a786-7767a0d159c2.m3u8
 Fox Business Network | HTTP 404 | https://tvsen6.aynaott.com/foxbusiness/index.m3u8
 GBS TV | HTTP 404 | https://goliveafrica.media:9998/live/647460ac1ddd6/index.m3u8
 GMTV | HTTP 404 | https://livechannel.mdc.akamaized.net/stitch/livechannel/1341/master1400000.m3u8;session=live_stream_1341
@@ -70,8 +74,11 @@ Noursat English | HTTP 404 | https://svs.itworkscdn.net/noursatenglive/noursaten
 Ogun State TV | HTTP 410 | https://hls-live-media-gc.cdn01.net/mpegts/232076_1278310/gNLf8P8wQsQG5Xo6J_cBuA/1796195571/media_mpegts_0.m3u8
 Overcomers TV | HTTP 404 | https://glorystartv.live/Overcomers/index.m3u8
 Palm Beach County TV Channel 20 (Palm Beach County FL) | HTTP 404 | https://pbcvideostreams1.pbc.gov/memfs/1af49f9a-6b90-4ec2-a640-7f65ceebed4a.m3u8
+People Are Awesome | HTTP 404 | https://mumbai-edge.smartplaytv.in/PeopleAreAwesome/index.m3u8
 Pillar TV | HTTP 404 | https://goliveafrica.media:9998/live/627e198474bd1/index.m3u8
+QTV Gambia | HTTP 404 | https://player.qtv.gm/hls/live.stream.m3u8
 Quest TV | HTTP 404 | https://media2.streambrothers.com:19360/8028/8028.m3u8
+RTN Chicago | HTTP 404 | https://651c69fa2ff4e.streamlock.net/3707/live1/chunklist.m3u8
 Raia TV | HTTP 404 | https://goliveafrica.media:9998/live/64873b6222c93/index.m3u8
 Red Bull TV SD | HTTP 404 | https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master_3360.m3u8
 Resurrection TV | HTTP 404 | https://1681360479.rsc.cdn77.org/1681360479/index.m3u8
@@ -81,6 +88,7 @@ Swerve Combat | HTTP 404 | https://linear-253.frequency.stream/dist/stirr/253/hl
 TBN | HTTP 404 | https://livecdn.use1-0004.jwplive.com/live/sites/Yal8cmyO/media/fCGf6ROk/live.isml/.m3u8
 TBN Inspire | HTTP 404 | https://livecdn.use1-0004.jwplive.com/live/sites/Yal8cmyO/media/yfFI83Xz/live.isml/.m3u8
 TCT | HTTP 404 | https://cdn.jwplayer.com/live/broadcast/frRD2nUK.m3u8
+TV Panou | HTTP 404 | http://tvpanoucom.srfms.com:1935/tvpanoucom/livestream/playlist.m3u8
 TV3 | HTTP 404 | https://customer-ezarl905qqr949qs.cloudflarestream.com/856e914abd09e036ce9ce4fa649278b2/manifest/video.m3u8
 TVCARiB | HTTP 404 | https://cdn.mycloudstream.io/hls/live/broadcast/s6nitpvn/index.m3u8
 TVS Film Noir Network | HTTP 404 | https://rpn.bozztv.com/trn01/gusa-TVSFilmNoir/index.m3u8
@@ -96,7 +104,4 @@ Urejesho TV Africa | HTTP 404 | https://goliveafrica.media:9998/live/64a26e4dd21
 Vantage Xmas | HTTP 404 | https://hls.lulzy.eu/vxmas_1080/index.m3u8
 Videoland Sports | HTTP 404 | http://70.39.201.210/gatt?id=gat%3A%3Avideoland-sport
 WITN 22 (Wilmington DE) | HTTP 404 | https://witn.cablecast.tv/live-4/live/live.m3u8
-Wazobia Max TV Port Harcourt | HTTP 404 | https://wazobia.live:8333/channel/wmaxph.m3u8
-Willow | HTTP 404 | https://tvsen5.aynaott.com/willowhd/index.m3u8
-Willow | HTTP 404 | https://tvsen7.aynaott.com/rEBp38Ax/index.m3u8
 X 102.7 FM | HTTP 404 | https://stream.castr.com/65dee3aad6beacddbd6cd1af/live_21e811c0d60d11eeaa1a471c2c967e4a/index.m3u8

@@ -69,6 +69,7 @@
   <channel site="clickthecity.com" site_id="30" lang="en" xmltv_id="CinemaxAsia.sg@SD">Cinemax</channel>
   <channel site="clickthecity.com" site_id="126" lang="en" xmltv_id="AXNAsia.sg@Philippines">AXN</channel>
   <channel site="clickthecity.com" site_id="139" lang="en" xmltv_id="Myx.ph@SD">MYX</channel>
+  <channel site="clickthecity.com" site_id="142" lang="en" xmltv_id="PBO.ph@SD">PBO</channel>
   <channel site="clickthecity.com" site_id="168" lang="en" xmltv_id="AnimaxAsia.sg@Philippines">Animax</channel>
   <channel site="content.astro.com.my" site_id="143" lang="en" xmltv_id="HBOAsia.sg@Vietnam">HBO HD</channel>
   <channel site="content.astro.com.my" site_id="161" lang="en" xmltv_id="KBSWorld.kr@SD">KBS World HD</channel>
@@ -732,7 +733,6 @@
   <channel site="m.tv.sms.cz" site_id="Wild+TV" lang="en" xmltv_id="WildTV.ca@SD">Wild TV</channel>
   <channel site="melita.com" site_id="6d7fbb66-a86a-46ef-9cb4-bee3594bfc39" lang="en" xmltv_id="HGTV.it@SD">HGTV HD</channel>
   <channel site="melita.com" site_id="9b2ff2da-b9d9-4ef7-be19-c16f7b6981f3" lang="en" xmltv_id="Eurosport1.fr@France">Eurosport HD</channel>
-  <channel site="melita.com" site_id="3e2db904-efad-4904-ab64-7d1ddabb251f" lang="en" xmltv_id="DisneyChannelEMEA.uk@SD">Disney Channel</channel>
   <channel site="melita.com" site_id="024900dd-988d-4875-b86d-b1615556dfe4" lang="en" xmltv_id="GODTV.uk@SD">GOD TV</channel>
   <channel site="melita.com" site_id="90866e92-bb52-4842-b00d-ae2bad9dfec6" lang="en" xmltv_id="SmashTV.mt@SD">Smash TV</channel>
   <channel site="melita.com" site_id="aeb3011d-9106-4621-b5e8-693dec45f33e" lang="en" xmltv_id="ducktv.sk@SD">Duck TV</channel>
@@ -746,6 +746,7 @@
   <channel site="mewatch.sg" site_id="97073" lang="en" xmltv_id="meWATCHLIVE1.sg@SD">LIVE 1</channel>
   <channel site="mncvision.id" site_id="350" lang="en" xmltv_id="ABCAustralia.au@SD">ABC Australia</channel>
   <channel site="mncvision.id" site_id="47" lang="en" xmltv_id="DreamWorksChannelAsia.us@SD">Dreamworks</channel>
+  <channel site="mncvision.id" site_id="161" lang="en" xmltv_id="KIX.hk@SD">KIX</channel>
   <channel site="mncvision.id" site_id="26" lang="en" xmltv_id="StudioUniversalLatinAmerica.us@Brazil">Studio Universal</channel>
   <channel site="mncvision.id" site_id="19" lang="en" xmltv_id="Thrill.hk@SD">Thrill</channel>
   <channel site="mytelly.co.uk" site_id="229/mutv" lang="en" xmltv_id="MUTV.uk@SD">MUTV</channel>
@@ -778,6 +779,7 @@
   <channel site="ontvtonight.com" site_id="us#69026454/espn2-hdtv" lang="en" xmltv_id="ESPN2.us@SD">ESPN2 HDTV</channel>
   <channel site="ontvtonight.com" site_id="us#69023272/espn-hdtv" lang="en" xmltv_id="ESPN.us@SD">ESPN HDTV</channel>
   <channel site="ontvtonight.com" site_id="us#69026524/espnu" lang="en" xmltv_id="ESPNU.us@SD">ESPNU</channel>
+  <channel site="ontvtonight.com" site_id="us#69022151/hbo-hdtv-east" lang="en" xmltv_id="HBO.us@East">HBO HDTV (East)</channel>
   <channel site="ontvtonight.com" site_id="us#69023748/the-nfl-network" lang="en" xmltv_id="NFLNetwork.us@SD">The NFL Network</channel>
   <channel site="ontvtonight.com" site_id="us#69032259/showtime-extreme-hdtv-east" lang="en" xmltv_id="ShowtimeExtreme.us@East">Showtime Extreme HDTV (East)</channel>
   <channel site="ontvtonight.com" site_id="us#69049896/showtime-familyzone-east" lang="en" xmltv_id="ShowtimeFamilyZone.us@East">Showtime FamilyZone (East)</channel>
